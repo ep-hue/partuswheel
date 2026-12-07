@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ACOG Ultrasound Redating Calculator — When to Change a Due Date (CO 700)</title>
+<title>LMP vs Ultrasound Due Date — ACOG Redating Calculator (CO 700)</title>
 <meta name="description" content="Free ACOG redating calculator: compare LMP dating with ultrasound gestational age and see instantly whether the pregnancy should be redated per ACOG Committee Opinion 700 thresholds.">
 <link rel="canonical" href="https://partuswheel.app/redating-calculator.html">
 <link rel="icon" type="image/png" href="/icon.png">
@@ -25,7 +25,7 @@
   "url": "https://partuswheel.app/redating-calculator.html",
   "description": "Compares LMP-based and ultrasound-based gestational age and applies ACOG Committee Opinion 700 redating thresholds.",
   "author": { "@type": "Organization", "name": "55DIGITS LLC", "url": "https://partuswheel.app/" },
-  "dateModified": "2026-10-04"
+  "dateModified": "2026-12-07"
 }
 </script>
 <script type="application/ld+json">
@@ -63,6 +63,46 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ultrasound dating is used from the start — there is nothing to redate against."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should the due date be changed based on ultrasound?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Per ACOG Committee Opinion 700, when the LMP–ultrasound difference is more than 5 days before 9w0d, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, or more than 21 days from 28w0d."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the ultrasound due date more accurate than the LMP due date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First-trimester ultrasound (crown–rump length up to 13w6d) is the most accurate method, at about ±5–7 days. LMP dating depends on recall and a 28-day-cycle assumption."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my LMP and ultrasound are 2 weeks apart?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If the ultrasound was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d–27w6d or later, 14 days does not exceed the threshold and LMP dating is kept."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the due date change after a later ultrasound?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Once the EDD is established, ACOG reserves subsequent changes for rare circumstances, so later scans do not routinely re-date the pregnancy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does suboptimally dated mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pregnancy without an ultrasound examination that confirms or revises the EDD before 22 0/7 weeks of gestation (ACOG CO 700)."
       }
     }
   ]
@@ -112,6 +152,10 @@
   .method ul { padding-left:1.2em; margin:.4em 0; }
   .reviewed { font-size:.85em; color:#6b7280; margin-top:.8em; }
   footer { margin:3em 0 2em; font-size:.85em; color:#6b7280; text-align:center; }
+
+  .tablewrap { overflow-x:auto; }
+  .guide h3 { font-size:1.02em; margin:1.4em 0 .3em; }
+  .related { font-size:.95em; } .related li { margin:.25em 0; }
 </style>
 </head>
 <body>
@@ -155,6 +199,68 @@
     <tr data-min="154" data-max="195"><td>22w0d – 27w6d</td><td>14 days</td></tr>
     <tr data-min="196" data-max="999"><td>28w0d and beyond</td><td>21 days</td></tr>
   </table>
+  <p>Three details that are easy to get wrong:</p>
+  <ul>
+    <li><strong>The window is chosen by the ultrasound gestational age</strong>, not the LMP gestational age.</li>
+    <li><strong>“More than” means strictly more.</strong> A difference exactly equal to the threshold keeps LMP dating.</li>
+    <li><strong>Direction does not matter.</strong> The rule applies whether the ultrasound is ahead of or behind the LMP.</li>
+  </ul>
+
+  
+  <section class="guide" id="guide">
+  <h2>Which is more accurate: LMP or ultrasound?</h2>
+  <p>Early ultrasound. LMP dating assumes a 28-day cycle with ovulation on day 14 and depends on recall; ACOG
+  cites studies in which only about half of women recall their LMP accurately. Ultrasound measures the embryo or
+  fetus directly, but its accuracy falls as pregnancy advances and individual size varies more:</p>
+  <div class="tablewrap"><table>
+    <tr><th>Ultrasound gestational age</th><th>Method</th><th>Accuracy (ACOG CO 700)</th></tr>
+    <tr><td>Up to 13w6d</td><td>Crown–rump length (CRL)</td><td>&plusmn;5–7 days</td></tr>
+    <tr><td>14w0d–21w6d</td><td>Composite biometry</td><td>&plusmn;7–10 days</td></tr>
+    <tr><td>22w0d–27w6d</td><td>Composite biometry</td><td>&plusmn;10–14 days</td></tr>
+    <tr><td>28w0d and later</td><td>Composite biometry</td><td>&plusmn;21–30 days</td></tr>
+  </table></div>
+  <p>Beyond a CRL of 84&nbsp;mm (about 14w0d), CRL loses accuracy and second-trimester biometry is used instead.</p>
+
+
+
+  <h2>Worked examples</h2>
+  <div class="tablewrap"><table>
+    <tr><th>GA by LMP</th><th>GA by ultrasound</th><th>Difference</th><th>Threshold</th><th>Decision</th></tr>
+    <tr><td>9w1d</td><td>8w2d</td><td>6 days</td><td>&gt;5</td><td>Redate to ultrasound</td></tr>
+    <tr><td>12w6d</td><td>12w0d</td><td>6 days</td><td>&gt;7</td><td>Keep LMP dating</td></tr>
+    <tr><td>21w4d</td><td>20w0d</td><td>11 days</td><td>&gt;10</td><td>Redate to ultrasound</td></tr>
+    <tr><td>24w0d</td><td>26w0d</td><td>14 days</td><td>&gt;14</td><td>Keep LMP dating (14 is not more than 14)</td></tr>
+  </table></div>
+
+
+  <h2>What if LMP and ultrasound are 2 weeks apart?</h2>
+  <p>A 14-day difference means different things at different stages:</p>
+  <ul>
+    <li><strong>Ultrasound before 22w0d:</strong> 14 days exceeds the threshold (5, 7 or 10 days) → redate to ultrasound.</li>
+    <li><strong>Ultrasound at 22w0d–27w6d:</strong> 14 days does not exceed 14 → keep LMP dating.</li>
+    <li><strong>Ultrasound at 28w0d or later:</strong> below the 21-day threshold → keep LMP dating.</li>
+  </ul>
+
+
+  <h2>Can the due date change in the third trimester?</h2>
+  <p>Rarely. Third-trimester ultrasound is the least reliable dating method (&plusmn;21–30 days). ACOG supports
+  adjusting the EDD when the <strong>first</strong> ultrasound of the pregnancy is done in the third trimester
+  and the discrepancy is <strong>more than 21 days</strong>. A pregnancy without an ultrasound that confirms or
+  revises the EDD before 22w0d is considered <strong>suboptimally dated</strong> (see ACOG Committee Opinion 688).</p>
+
+
+  <h2>What about later scans?</h2>
+  <p>Once the EDD has been set from the LMP, the first accurate ultrasound or both, ACOG recommends that it be
+  discussed with the patient and documented clearly, and that <strong>subsequent changes be reserved for rare
+  circumstances</strong>, so later scans do not routinely re-date the pregnancy. If the LMP is
+  unknown, dating is based on ultrasound, with the earliest CRL measurement prioritized as the most reliable.</p>
+
+
+  <h2>IVF pregnancies</h2>
+  <p>If the pregnancy came from assisted reproduction, ACOG says the ART-derived gestational age — embryo age and
+  transfer date — should be used to assign the EDD. See <a href="/ivf-due-date-calculator.html#guide">how to
+  calculate a due date after IVF</a>.</p>
+  </section>
 
   <div class="cta">
     <b>Partus: Pregnancy Wheel — this rule, applied automatically.</b>
@@ -178,7 +284,23 @@
     overruled.</p>
     <h3>What if the LMP is unknown or unreliable?</h3>
     <p>Ultrasound dating is used from the start — there is nothing to redate against.</p>
+  
+    <h3>When should the due date be changed based on ultrasound?</h3>
+    <p>Per ACOG Committee Opinion 700, when the LMP–ultrasound difference is more than 5 days before 9w0d, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, or more than 21 days from 28w0d.</p>
+    <h3>Is the ultrasound due date more accurate than the LMP due date?</h3>
+    <p>First-trimester ultrasound (crown–rump length up to 13w6d) is the most accurate method, at about ±5–7 days. LMP dating depends on recall and a 28-day-cycle assumption.</p>
+    <h3>What if my LMP and ultrasound are 2 weeks apart?</h3>
+    <p>If the ultrasound was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d–27w6d or later, 14 days does not exceed the threshold and LMP dating is kept.</p>
+    <h3>Can the due date change after a later ultrasound?</h3>
+    <p>Once the EDD is established, ACOG reserves subsequent changes for rare circumstances, so later scans do not routinely re-date the pregnancy.</p>
+    <h3>What does suboptimally dated mean?</h3>
+    <p>A pregnancy without an ultrasound examination that confirms or revises the EDD before 22 0/7 weeks of gestation (ACOG CO 700).</p>
   </div>
+
+  <h2>Related</h2>
+  <ul class="related">
+    <li><a href="/blog/naegeles-rule.html">Naegele's Rule: Formula, Worked Examples and Practice Questions</a></li>
+  </ul>
 
   <div class="method">
   <h2>Methodology &amp; sources</h2>
@@ -191,7 +313,11 @@
   All arithmetic runs in your browser; nothing you enter is sent anywhere. The same rules power the
   Partus iOS app. This page is a reference tool for healthcare professionals. It does not provide
   medical advice or diagnosis.</p>
-  <p class="reviewed">Last reviewed: <time datetime="2026-10-04">October 4, 2026</time> &middot; Published by 55DIGITS LLC &middot;
+    <p><strong>Further references:</strong></p>
+  <ol>
+    <li>American College of Obstetricians and Gynecologists. Management of Suboptimally Dated Pregnancies. <em>Committee Opinion No.&nbsp;688</em>. 2017.</li>
+  </ol>
+  <p class="reviewed">Last reviewed: <time datetime="2026-12-07">December 7, 2026</time> &middot; Published by 55DIGITS LLC &middot;
   Corrections: <a href="mailto:ep@tommano.com">ep@tommano.com</a></p>
   </div>
 </main>

@@ -25,7 +25,7 @@
   "url": "https://partuswheel.app/ivf-due-date-calculator.html",
   "description": "Computes the estimated due date, equivalent LMP and gestational age from an IVF embryo transfer date (day-3, day-5 or day-6 transfer).",
   "author": { "@type": "Organization", "name": "55DIGITS LLC", "url": "https://partuswheel.app/" },
-  "dateModified": "2026-10-04"
+  "dateModified": "2026-12-07"
 }
 </script>
 <script type="application/ld+json">
@@ -80,6 +80,22 @@
         "@type": "Answer",
         "text": "IVF dating is generally kept, because it is more precise than measurement-based estimates. For non-IVF pregnancies, ultrasound may replace LMP dating — check our ACOG redating calculator."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate a due date after IVF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add (266 − embryo age) days to the transfer date: +263 days for a day-3 embryo, +261 for a day-5 blastocyst and +260 for a day-6 blastocyst."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many weeks pregnant am I on the day of a day-5 transfer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2 weeks 5 days. On the day of a day-3 transfer the gestational age is 2 weeks 3 days, and on the day of a day-6 transfer 2 weeks 6 days."
+      }
     }
   ]
 }
@@ -133,6 +149,10 @@
   .method ul { padding-left:1.2em; margin:.4em 0; }
   .reviewed { font-size:.85em; color:#6b7280; margin-top:.8em; }
   footer { margin:3em 0 2em; font-size:.85em; color:#6b7280; text-align:center; }
+
+  .tablewrap { overflow-x:auto; }
+  .guide h3 { font-size:1.02em; margin:1.4em 0 .3em; }
+  .related { font-size:.95em; } .related li { margin:.25em 0; }
 </style>
 </head>
 <body>
@@ -170,15 +190,67 @@
   </div>
 
   <h2>How the dates are calculated</h2>
-  <table>
-    <tr><th>Transfer type</th><th>Due date</th><th>Equivalent LMP</th></tr>
-    <tr><td>Day-3 embryo transfer</td><td>transfer + 263 days</td><td>transfer − 17 days</td></tr>
-    <tr><td>Day-5 (blastocyst) transfer</td><td>transfer + 261 days</td><td>transfer − 19 days</td></tr>
-    <tr><td>Day-6 (blastocyst) transfer</td><td>transfer + 260 days</td><td>transfer − 20 days</td></tr>
-  </table>
-  <p class="fine">Logic: a pregnancy is 266 days from fertilization, and the embryo was already
-  3, 5 or 6 days old at transfer — so EDD = transfer + (266 − embryo age). The equivalent LMP places
-  fertilization on "cycle day 14", which lets standard 40-week dating work as usual.</p>
+  <p>A pregnancy lasts about <strong>266 days from fertilization</strong> (280 days from an LMP two weeks before
+  conception). On the day of transfer the embryo is already 3, 5 or 6 days old, so:</p>
+  <p style="text-align:center"><strong>EDD = transfer date + (266 − embryo age)</strong></p>
+  <div class="tablewrap"><table>
+    <tr><th>Embryo at transfer</th><th>Due date</th><th>Equivalent LMP</th><th>GA on transfer day</th></tr>
+    <tr><td>Day 3 (cleavage stage)</td><td>transfer + 263 days</td><td>transfer &minus; 17 days</td><td>2w3d</td></tr>
+    <tr><td>Day 5 (blastocyst)</td><td>transfer + 261 days</td><td>transfer &minus; 19 days</td><td>2w5d</td></tr>
+    <tr><td>Day 6 (blastocyst)</td><td>transfer + 260 days</td><td>transfer &minus; 20 days</td><td>2w6d</td></tr>
+  </table></div>
+  <p>ACOG CO 700 gives the day-3 (263) and day-5 (261) offsets explicitly; the day-6 offset follows the same
+  arithmetic. The equivalent LMP (EDD &minus; 280 days) lets standard 40-week dating, trimesters and milestones
+  work as usual.</p>
+
+  
+  <section class="guide" id="guide">
+  <h2>Why IVF dating is different</h2>
+  <p>In a spontaneous pregnancy the date of conception is estimated from the LMP. After IVF it is known: the
+  embryo's age on the day of transfer is recorded. ACOG Committee Opinion 700 therefore says the
+  <strong>ART-derived gestational age should be used to assign the EDD</strong>, using the age of the embryo and
+  the date of transfer.</p>
+
+
+
+  <h2>Worked example</h2>
+  <p>Embryo transfer on <strong>March 16, 2026</strong>:</p>
+  <div class="tablewrap"><table>
+    <tr><th>Transfer</th><th>EDD</th><th>Equivalent LMP</th></tr>
+    <tr><td>Day 3</td><td>December 4, 2026</td><td>February 27, 2026</td></tr>
+    <tr><td>Day 5</td><td>December 2, 2026</td><td>February 25, 2026</td></tr>
+    <tr><td>Day 6</td><td>December 1, 2026</td><td>February 24, 2026</td></tr>
+  </table></div>
+  <p>Cross-check for a fresh cycle: if the eggs were retrieved and fertilized on March 11 and a day-5 embryo was
+  transferred on March 16, the retrieval date + 266 days is also December 2, 2026.</p>
+
+
+  <h2>Frozen embryo transfer (FET)</h2>
+  <p>The same formula applies. What matters is the embryo's developmental age at transfer, not whether it was
+  fresh or thawed: a frozen day-5 blastocyst is dated as day 5.</p>
+
+
+  <h2>Day-6 and day-7 blastocysts: why clinics differ</h2>
+  <p>Under the embryo-age method, each extra day of embryo age moves the due date one day earlier: day 5 = +261,
+  day 6 = +260, day 7 = +259. Some fertility clinics instead date all blastocysts transferred on the same day
+  alike — for example treating day-6 and day-7 embryos as day 5 (+261). The difference is only 1–2 days. For the
+  medical record, follow the dating convention of the treating clinic and document which one was used.</p>
+
+
+  <h2>Donor eggs and twins</h2>
+  <ul>
+    <li><strong>Donor eggs or donor embryos:</strong> the calculation is the same — it depends on the embryo's age
+    and the transfer date, not on whose egg it was.</li>
+    <li><strong>Twins:</strong> the dating arithmetic does not change. The timing of delivery for a twin pregnancy
+    is a separate clinical decision.</li>
+  </ul>
+
+
+  <h2>Can an ultrasound change an IVF due date?</h2>
+  <p>Generally not. ACOG directs that the ART-derived gestational age be used to assign the EDD, because the
+  conception date is known precisely. The ultrasound redating thresholds are for pregnancies dated by the LMP —
+  see <a href="/redating-calculator.html#guide">LMP vs ultrasound due date</a>.</p>
+  </section>
 
   <div class="cta">
     <b>Partus: Pregnancy Wheel — IVF dating built in, including day-6.</b>
@@ -214,7 +286,17 @@
     <p>IVF dating is generally kept, because it is more precise than measurement-based estimates.
     For non-IVF pregnancies, ultrasound may replace LMP dating — check our
     <a href="/redating-calculator.html">ACOG redating calculator</a>.</p>
+  
+    <h3>How do you calculate a due date after IVF?</h3>
+    <p>Add (266 − embryo age) days to the transfer date: +263 days for a day-3 embryo, +261 for a day-5 blastocyst and +260 for a day-6 blastocyst.</p>
+    <h3>How many weeks pregnant am I on the day of a day-5 transfer?</h3>
+    <p>2 weeks 5 days. On the day of a day-3 transfer the gestational age is 2 weeks 3 days, and on the day of a day-6 transfer 2 weeks 6 days.</p>
   </div>
+
+  <h2>Related</h2>
+  <ul class="related">
+    <li><a href="/blog/naegeles-rule.html">Naegele's Rule: Formula, Worked Examples and Practice Questions</a></li>
+  </ul>
 
   <div class="method">
   <h2>Methodology &amp; sources</h2>
@@ -228,7 +310,7 @@
   All arithmetic runs in your browser; nothing you enter is sent anywhere. The same rules power the
   Partus iOS app. This page is a reference tool for healthcare professionals. It does not provide
   medical advice or diagnosis.</p>
-  <p class="reviewed">Last reviewed: <time datetime="2026-10-04">October 4, 2026</time> &middot; Published by 55DIGITS LLC &middot;
+  <p class="reviewed">Last reviewed: <time datetime="2026-12-07">December 7, 2026</time> &middot; Published by 55DIGITS LLC &middot;
   Corrections: <a href="mailto:ep@tommano.com">ep@tommano.com</a></p>
   </div>
 </main>
