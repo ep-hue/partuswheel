@@ -159,6 +159,20 @@
   .tablewrap { overflow-x:auto; }
   .guide h3 { font-size:1.02em; margin:1.4em 0 .3em; }
   .related { font-size:.95em; } .related li { margin:.25em 0; }
+
+  /* App block (16.12.2026) */
+  .app-cta { display:flex; gap:18px; align-items:center; background:var(--navy); color:#fff;
+             border-radius:16px; padding:18px; margin:22px 0; }
+  .app-shot { width:150px; height:auto; border-radius:12px; flex:0 0 auto; }
+  .app-txt b { display:block; font-size:1.05em; margin-bottom:4px; }
+  .app-txt p { margin:.3em 0; color:#cfd8e3; font-size:.93em; }
+  .app-txt p.app-price { color:#8fd3e3; font-size:.85em; }
+  .app-btn { display:inline-block; background:#fff; color:var(--navy); font-weight:600;
+             padding:10px 18px; border-radius:11px; text-decoration:none; margin-top:6px; }
+  .app-qr { display:none; align-items:center; gap:10px; margin-top:10px; font-size:.8em; color:#aeb8c8; }
+  .app-qr svg { width:88px; height:88px; background:#fff; border-radius:6px; flex:0 0 auto; }
+  @media (hover:hover) and (pointer:fine) { .app-qr { display:flex; } }
+  @media (max-width:480px) { .app-cta { gap:12px; padding:14px; } .app-shot { width:108px; } }
 </style>
 </head>
 <body>
@@ -194,6 +208,17 @@
       <div class="card tri"><div class="k">Trimester</div><div class="v" id="oTri">—</div></div>
     </div>
   </div>
+
+  <aside class="app-cta" aria-label="Partus app for iPhone and iPad">
+    <img class="app-shot" src="/app-wheel.jpg" width="150" height="325" loading="lazy" alt="Partus app: LMP, due date and gestational age on one screen">
+    <div class="app-txt">
+      <b>The same calculator on your iPhone — offline</b>
+      <p>Partus puts LMP, due date, gestational age and conception on one screen, editable in both directions.</p>
+      <p class="app-price">Free download — the wheel is free. Partus Pro ($4.99 one-time, no subscription) adds ACOG redating, IVF dating and the Bishop score.</p>
+      <a class="app-btn" href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-obwheel-top&amp;mt=8">Download on the App Store</a>
+      <div class="app-qr"><svg role="img" aria-label="QR code: Partus on the App Store" viewBox="0 0 45 45" class="segno"><path fill="#fff" d="M0 0h45v45h-45z"/><path class="qrline" stroke="#0d1420" d="M2 2.5h7m3 0h2m2 0h3m1 0h3m2 0h1m2 0h1m2 0h1m1 0h1m2 0h7m-41 1h1m5 0h1m2 0h1m3 0h2m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m4 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h2m6 0h1m3 0h1m5 0h5m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m3 0h1m2 0h1m2 0h1m1 0h4m3 0h1m6 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h3m5 0h1m2 0h1m3 0h2m1 0h1m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h1m3 0h2m4 0h1m3 0h1m1 0h1m2 0h2m1 0h1m3 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h2m1 0h1m1 0h2m6 0h1m1 0h1m2 0h2m4 0h1m-33 1h1m1 0h5m5 0h1m1 0h4m1 0h1m2 0h1m1 0h3m2 0h1m4 0h5m-37 1h1m1 0h2m3 0h1m1 0h1m1 0h4m2 0h3m1 0h2m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-41 1h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m1 0h1m2 0h1m2 0h2m-36 1h5m2 0h4m2 0h1m1 0h1m1 0h4m6 0h1m2 0h3m3 0h1m-38 1h2m1 0h7m3 0h7m5 0h1m3 0h1m1 0h1m1 0h1m3 0h3m-38 1h4m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h5m5 0h3m3 0h1m-40 1h2m2 0h2m2 0h2m1 0h2m1 0h2m2 0h1m2 0h1m3 0h1m6 0h1m2 0h2m1 0h1m-38 1h4m2 0h3m1 0h3m1 0h1m2 0h4m1 0h1m1 0h1m1 0h1m5 0h2m1 0h1m1 0h1m-40 1h2m1 0h1m1 0h4m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h3m1 0h2m1 0h1m1 0h2m-39 1h1m2 0h1m4 0h1m1 0h1m3 0h8m1 0h4m1 0h1m2 0h1m2 0h7m-41 1h2m1 0h1m1 0h2m4 0h3m2 0h2m3 0h1m2 0h5m1 0h1m5 0h2m-38 1h1m7 0h1m1 0h1m1 0h1m2 0h4m2 0h5m10 0h1m3 0h1m-40 1h2m1 0h1m1 0h2m2 0h1m8 0h3m4 0h2m2 0h1m1 0h2m1 0h1m1 0h2m1 0h1m-41 1h1m1 0h1m6 0h1m2 0h5m1 0h2m1 0h4m3 0h1m2 0h6m2 0h2m-41 1h2m4 0h1m1 0h4m1 0h2m1 0h1m1 0h1m1 0h1m6 0h2m1 0h1m1 0h2m1 0h2m1 0h1m-39 1h2m5 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h1m1 0h2m3 0h1m4 0h1m-41 1h1m1 0h5m1 0h3m1 0h1m1 0h4m1 0h1m2 0h5m2 0h1m3 0h1m1 0h1m2 0h1m-39 1h1m2 0h1m4 0h1m2 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m2 0h1m1 0h2m2 0h1m-41 1h1m4 0h3m1 0h5m1 0h1m1 0h1m2 0h1m3 0h7m1 0h1m1 0h1m-34 1h1m1 0h3m1 0h1m1 0h6m5 0h2m8 0h3m3 0h2m-38 1h5m1 0h1m3 0h2m2 0h2m1 0h1m1 0h2m2 0h3m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m-41 1h4m3 0h1m1 0h1m5 0h1m1 0h1m3 0h2m3 0h2m2 0h1m3 0h3m3 0h1m-41 1h1m2 0h2m1 0h1m1 0h1m2 0h2m1 0h2m4 0h1m2 0h6m1 0h1m2 0h2m1 0h1m-37 1h1m1 0h3m3 0h4m1 0h3m2 0h1m2 0h1m1 0h1m2 0h2m5 0h2m1 0h2m1 0h1m-40 1h1m1 0h1m2 0h2m1 0h1m2 0h2m1 0h1m1 0h3m3 0h6m1 0h11m-32 1h2m1 0h3m1 0h2m1 0h3m1 0h2m4 0h5m3 0h1m2 0h2m-41 1h7m2 0h1m3 0h2m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m-40 1h1m5 0h1m1 0h4m1 0h1m5 0h2m5 0h1m1 0h3m1 0h1m3 0h1m2 0h1m-40 1h1m1 0h3m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1m1 0h3m4 0h1m4 0h8m-40 1h1m1 0h3m1 0h1m1 0h1m8 0h1m1 0h1m3 0h2m1 0h1m3 0h1m1 0h2m1 0h1m1 0h1m-38 1h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m2 0h1m1 0h1m4 0h2m1 0h2m1 0h4m1 0h1m-39 1h1m5 0h1m2 0h1m1 0h1m5 0h7m3 0h2m1 0h3m1 0h1m1 0h2m1 0h1m-40 1h7m1 0h1m1 0h1m5 0h2m4 0h1m1 0h6m1 0h1m3 0h2m1 0h1"/></svg><span>On a computer? Scan with your iPhone camera to open Partus in the App Store.</span></div>
+    </div>
+  </aside>
 
   <h2>Milestone dates for this pregnancy</h2>
   <table id="mst">
