@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Partus — Pregnancy Wheel &amp; OB Wheel App with ACOG Redating, IVF Dating and Bishop Score</title>
-<meta name="description" content="Pregnancy wheel (OB wheel) app for clinicians: gestational age and due date calculator with ACOG ultrasound redating, IVF transfer dating and Bishop score. Free to download, one-time unlock for pro features, no account, works offline. iPhone and iPad.">
+<title>Partus: Pregnancy Wheel App + LMP &amp; Gestational Age Calculator</title>
+<meta name="description" content="Free LMP calculator for clinicians: enter the first day of the last menstrual period to get the due date (LMP + 280 days) and gestational age today. Plus Partus, the pregnancy wheel app with ACOG ultrasound redating, IVF dating and the Bishop score.">
 <link rel="canonical" href="https://partuswheel.app/">
 <link rel="icon" type="image/png" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
@@ -36,7 +36,7 @@
   "url": "https://partuswheel.app/",
   "installUrl": "https://apps.apple.com/us/app/partus-pregnancy-wheel/id6796027980",
   "author": { "@type": "Organization", "name": "55DIGITS LLC", "url": "https://partuswheel.app/" },
-  "dateModified": "2026-12-02"
+  "dateModified": "2026-12-30"
 }
 </script>
 <script type="application/ld+json">
@@ -49,6 +49,38 @@
   "email": "ep@tommano.com",
   "sameAs": ["https://www.facebook.com/profile.php?id=61593660262211",
              "https://apps.apple.com/us/app/partus-pregnancy-wheel/id6796027980"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate the due date from the LMP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add 280 days (40 weeks) to the first day of the last menstrual period. Example: LMP March 1, 2026 gives an estimated due date of December 6, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is gestational age calculated from the LMP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Count the days from the first day of the LMP to the date in question and write them as whole weeks plus days. Example: with an LMP of March 1, 2026, the gestational age on June 15, 2026 is 15 weeks 1 day (106 days)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is LMP dating?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LMP dating assumes a regular 28-day cycle with ovulation around day 14 and an accurate memory of the date. Ultrasound measurement in the first trimester (up to 13 6/7 weeks) is the most accurate way to establish or confirm gestational age; when the two differ by more than the ACOG CO 700 thresholds, the due date is changed to the ultrasound date."
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -87,6 +119,21 @@
   .app-qr { display:none; align-items:center; gap:12px; font-size:.85em; color:#6b7280; margin:0 0 8px; }
   .app-qr svg { width:96px; height:96px; flex:0 0 auto; }
   @media (hover:hover) and (pointer:fine) { .app-qr { display:flex; } }
+
+  /* LMP calculator (30.12.2026) */
+  .lmpcalc h2 { margin-top:0; }
+  .lc-box { background:#f4f6f9; border:1px solid #e2e7ee; border-radius:14px; padding:16px 18px; margin:12px 0 8px; }
+  .lc-box label { font-weight:600; font-size:.95em; display:block; margin-bottom:6px; }
+  .lc-box input[type=date] { font:inherit; font-size:1.05em; padding:8px 10px; border:1px solid #cfd6df; border-radius:10px; background:#fff; color:#1c2733; }
+  .lc-out { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px; }
+  .lc-out div { border-radius:12px; padding:10px 12px; color:#fff; }
+  .lc-out span { display:block; font-size:.72em; text-transform:uppercase; letter-spacing:.05em; opacity:.9; }
+  .lc-out b { font-size:1.05em; }
+  .lc-edd { background:var(--edd); } .lc-ga { background:var(--ga); } .lc-tri { background:var(--lmp); }
+  .lc-more { font-size:.9em; color:#4b5563; margin:.6em 0 0; }
+  .lc-faq h3 { font-size:1em; margin:1.1em 0 .2em; }
+  .lc-faq p { margin:.2em 0; color:#4b5563; font-size:.95em; }
+  @media (max-width:480px) { .lc-out { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -108,6 +155,32 @@
 </div>
 
 <main>
+  <section class="lmpcalc" id="lmp-calculator" aria-labelledby="lc-title">
+  <h2 id="lc-title">LMP calculator: due date and gestational age</h2>
+  <p>Enter the first day of the last menstrual period. This gestation calculator gives the estimated due date
+  (LMP + 280 days, the convention in ACOG Committee Opinion 700), the gestational age today and the trimester.</p>
+  <div class="lc-box">
+    <label for="lcLmp">First day of the LMP</label>
+    <input type="date" id="lcLmp">
+    <div class="lc-out" role="status" aria-live="polite">
+      <div class="lc-edd"><span>Due date (EDD)</span><b id="lcEdd">—</b></div>
+      <div class="lc-ga"><span>Gestational age today</span><b id="lcGa">—</b></div>
+      <div class="lc-tri"><span>Trimester</span><b id="lcTri">—</b></div>
+    </div>
+    <p class="lc-more">Starting from a due date or conception date, or need milestone dates? Use the full
+    <a href="/ob-wheel.html">pregnancy wheel calculator</a>. Ultrasound disagrees with the LMP? Use the
+    <a href="/redating-calculator.html">ACOG redating calculator</a>.</p>
+  </div>
+  <div class="lc-faq">
+    <h3>How do you calculate the due date from the LMP?</h3>
+    <p>Add 280 days (40 weeks) to the first day of the last menstrual period. Example: LMP March 1, 2026 gives an estimated due date of December 6, 2026.</p>
+    <h3>How is gestational age calculated from the LMP?</h3>
+    <p>Count the days from the first day of the LMP to the date in question and write them as whole weeks plus days. Example: with an LMP of March 1, 2026, the gestational age on June 15, 2026 is 15 weeks 1 day (106 days).</p>
+    <h3>How accurate is LMP dating?</h3>
+    <p>LMP dating assumes a regular 28-day cycle with ovulation around day 14 and an accurate memory of the date. Ultrasound measurement in the first trimester (up to 13 6/7 weeks) is the most accurate way to establish or confirm gestational age; when the two differ by more than the ACOG CO 700 thresholds, the due date is changed to the ultrasound date — see the <a href="/redating-calculator.html">ACOG redating calculator</a>.</p>
+  </div>
+  </section>
+
   <div class="shots" aria-label="Partus screenshots">
     <img src="/app-wheel.jpg" width="150" height="325" loading="lazy" alt="Partus: the OB wheel — LMP, due date and gestational age on one screen">
     <img src="/app-redating.jpg" width="150" height="325" loading="lazy" alt="Partus: ACOG ultrasound redating built in">
@@ -184,8 +257,8 @@
   <h2 id="privacy">Privacy Policy</h2>
   <p><strong>The Partus app collects no data.</strong> The Partus app has no account, no sign-in,
   no analytics, no advertising and no third-party code. The app never connects to the
-  internet: every calculation happens on your device, and the only value the app stores
-  (the last entered date) stays in your device's local storage. Nothing from the app is ever
+  internet: every calculation happens on your device, and the few values the app stores
+  (the last entered date, and how many free days of Partus Pro have been used) stay on your device. Nothing from the app is ever
   transmitted to us or to anyone else. Because the app collects no data, there is nothing for us
   to share, sell, or delete.</p>
   <p><strong>This website (partuswheel.app)</strong> uses Cloudflare Web Analytics to count page views.
@@ -194,7 +267,7 @@
   site run in your browser — nothing you type into them is sent anywhere.</p>
   <p>If you have any questions about this policy, contact
   <a href="mailto:ep@tommano.com">ep@tommano.com</a>.</p>
-  <p>Effective date: November 11, 2026.</p>
+  <p>Effective date: December 30, 2026.</p>
 
   <h2 id="disclaimer">Disclaimer</h2>
   <p>Partus is a reference calculator for healthcare professionals.
@@ -205,6 +278,34 @@
 
 <footer>&copy; 2026 55DIGITS LLC &middot; <a href="/blog/">Blog</a> &middot; <a href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-partuswheel&amp;mt=8">Partus on the App Store</a> &middot; <a href="https://www.facebook.com/profile.php?id=61593660262211">Facebook</a> &middot; <a href="/redating-calculator.html">Free ACOG Redating Calculator</a> &middot; <a href="/ob-wheel.html">Free Pregnancy Wheel Calculator</a> &middot; <a href="/ivf-due-date-calculator.html">Free IVF Due Date Calculator</a> &middot; <a href="/bishop-score-calculator.html">Free Bishop Score Calculator</a><br><a href="https://apptierlist.com/apps/partus-pregnancy-wheel-6796027980/?from=badge"><img src="https://apptierlist.com/badge/partus-pregnancy-wheel-6796027980.svg?k=atl-3xeyyh" alt="Partus: Pregnancy Wheel on AppTierList" height="32" style="margin-top:1em"></a></footer>
 
+<script>
+(function () {
+  var DAY = 86400000;
+  var inp = document.getElementById('lcLmp'), oEdd = document.getElementById('lcEdd'),
+      oGa = document.getElementById('lcGa'), oTri = document.getElementById('lcTri');
+  if (!inp) return;
+  function fmt(d) { return d.toLocaleDateString('en-US', { year:'numeric', month:'short', day:'numeric' }); }
+  function iso(d) { var z = new Date(d.getTime() - d.getTimezoneOffset()*60000); return z.toISOString().slice(0,10); }
+  function parse(v) { if (!v) return null; var p = v.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+  function today0() { var t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); }
+  function addDays(d, n) { var r = new Date(d); r.setDate(r.getDate() + n); return r; }
+  function calc() {
+    var lmp = parse(inp.value);
+    if (!lmp) { oEdd.textContent = oGa.textContent = oTri.textContent = '—'; return; }
+    oEdd.textContent = fmt(addDays(lmp, 280));
+    var ga = Math.round((today0() - lmp) / DAY);
+    if (ga < 0) { oGa.textContent = 'LMP is in the future'; oTri.textContent = '—'; }
+    else if (ga > 308) { oGa.textContent = 'Over 44 weeks — check the date'; oTri.textContent = '—'; }
+    else {
+      oGa.textContent = Math.floor(ga/7) + ' w ' + (ga%7) + ' d · ' + ga + ' days';
+      oTri.textContent = ga < 98 ? 'First' : ga < 196 ? 'Second' : ga < 294 ? 'Third' : 'Third · post-term (42w+)';
+    }
+  }
+  inp.value = iso(addDays(today0(), -70));   // example: 10 weeks ago
+  inp.addEventListener('input', calc); inp.addEventListener('change', calc);
+  calc();
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "28341c57140f4ee3a4fb2a003dbe55ce"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
