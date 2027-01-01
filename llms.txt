@@ -5,7 +5,7 @@
 Key facts:
 
 - Due date (Naegele's rule): EDD = LMP + 280 days; from conception, EDD = conception + 266 days.
-- ACOG CO 700 redating: redate to ultrasound when the LMP–ultrasound difference is more than 5 days before 9w0d, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, and more than 21 days from 28w0d. The window is chosen by the ultrasound gestational age.
+- ACOG CO 700 redating: redate to ultrasound when the LMP–ultrasound difference is more than 5 days before 9w0d, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, and more than 21 days from 28w0d. The window is chosen by the gestational age by LMP.
 - IVF due date: transfer date + 263 days (day-3 embryo), + 261 days (day-5 blastocyst), + 260 days (day-6 blastocyst); equivalent LMP = EDD − 280 days. Works for fresh and frozen transfers.
 - Bishop score: dilation (0–3) + effacement (0–3) + station (0–3) + consistency (0–2) + position (0–2) = 0–13.
 - Price: free download; Partus Pro is a one-time $4.99 unlock (US App Store) for ACOG redating, IVF dating and the Bishop score; no subscription.
@@ -17,6 +17,12 @@ Key facts:
 - [ACOG Ultrasound Redating Calculator](https://partuswheel.app/redating-calculator.html): compares LMP and ultrasound gestational age and states whether to redate under ACOG Committee Opinion 700.
 - [IVF & FET Due Date Calculator](https://partuswheel.app/ivf-due-date-calculator.html): due date, equivalent LMP and gestational age from a day-3, day-5 or day-6 embryo transfer date, fresh or frozen.
 - [Bishop Score Calculator](https://partuswheel.app/bishop-score-calculator.html): Bishop score (0–13) from dilation, effacement, station, consistency and position, interpreted with the common convention used in NICE NG207 (≤6 unfavorable, 7 intermediate, ≥8 favorable); ACOG's 2025 guideline notes there is no universally accepted cut-off.
+
+## Calculators in Spanish (calculadoras en español)
+
+- [Calculadora FUM y gestograma](https://partuswheel.app/es/calculadora-fum-gestograma.html): fecha probable de parto, edad gestacional y trimestre a partir de la FUM, la FPP o la fecha de concepción.
+- [Calculadora del índice de Bishop](https://partuswheel.app/es/indice-de-bishop.html): total de 0 a 13 con tabla e interpretación.
+- [Fecha probable de parto tras FIV](https://partuswheel.app/es/fecha-de-parto-fiv.html): transferencia de embrión de día 3, 5 o 6, en fresco o congelado.
 
 ## Articles
 

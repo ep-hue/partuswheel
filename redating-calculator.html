@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LMP vs Ultrasound Due Date — ACOG Redating Calculator (CO 700)</title>
-<meta name="description" content="Free ACOG redating calculator: compare LMP dating with ultrasound gestational age and see instantly whether the pregnancy should be redated per ACOG Committee Opinion 700 thresholds.">
+<meta name="description" content="ACOG redating calculator: compare gestational age by LMP and by ultrasound and see at once whether to redate under the ACOG Committee Opinion 700 thresholds.">
 <link rel="canonical" href="https://partuswheel.app/redating-calculator.html">
 <link rel="icon" type="image/png" href="/icon.png">
 <meta name="apple-itunes-app" content="app-id=6796027980">
@@ -29,7 +29,7 @@
   "url": "https://partuswheel.app/redating-calculator.html",
   "description": "Compares LMP-based and ultrasound-based gestational age and applies ACOG Committee Opinion 700 redating thresholds.",
   "author": { "@type": "Organization", "name": "55DIGITS LLC", "url": "https://partuswheel.app/" },
-  "dateModified": "2026-12-07"
+  "dateModified": "2027-01-01"
 }
 </script>
 <script type="application/ld+json">
@@ -90,7 +90,7 @@
       "name": "What if my LMP and ultrasound are 2 weeks apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the ultrasound was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d–27w6d or later, 14 days does not exceed the threshold and LMP dating is kept."
+        "text": "If the gestational age by LMP was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d or later by LMP, 14 days does not exceed the threshold and LMP dating is kept."
       }
     },
     {
@@ -186,7 +186,7 @@
 </div>
 
 <main>
-  <div class="qa"><b class="lbl">Quick answer</b><p>Per ACOG Committee Opinion 700, redate to the ultrasound when the difference between LMP and ultrasound gestational age is <strong>more than 5 days before 9w0d</strong>, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, and more than 21 days from 28w0d. The window is chosen by the ultrasound gestational age.</p></div>
+  <div class="qa"><b class="lbl">Quick answer</b><p>Per ACOG Committee Opinion 700, redate to the ultrasound when the difference between LMP and ultrasound gestational age is <strong>more than 5 days before 9w0d</strong>, more than 7 days at 9w0d–15w6d, more than 10 days at 16w0d–21w6d, more than 14 days at 22w0d–27w6d, and more than 21 days from 28w0d. The window is chosen by the gestational age by LMP.</p></div>
 
   <div class="calc">
     <div class="row">
@@ -218,10 +218,10 @@
   </aside>
 
   <h2>The ACOG CO 700 thresholds</h2>
-  <p class="fine">The window is chosen by the <strong>ultrasound</strong> gestational age. Redate only when the
+  <p class="fine">The window is chosen by the gestational age <strong>by LMP</strong> on the day of the scan. Redate only when the
   difference <strong>exceeds</strong> the threshold — exactly at the threshold, LMP dating stands.</p>
   <table id="thr">
-    <tr><th>Ultrasound GA</th><th>Redate if difference is more than</th></tr>
+    <tr><th>GA by LMP</th><th>Redate if difference is more than</th></tr>
     <tr data-min="0"   data-max="62"><td>up to 8w6d</td><td>5 days</td></tr>
     <tr data-min="63"  data-max="111"><td>9w0d – 15w6d</td><td>7 days</td></tr>
     <tr data-min="112" data-max="153"><td>16w0d – 21w6d</td><td>10 days</td></tr>
@@ -230,7 +230,7 @@
   </table>
   <p>Three details that are easy to get wrong:</p>
   <ul>
-    <li><strong>The window is chosen by the ultrasound gestational age</strong>, not the LMP gestational age.</li>
+    <li><strong>The window is chosen by the LMP gestational age</strong>, not the ultrasound gestational age.</li>
     <li><strong>“More than” means strictly more.</strong> A difference exactly equal to the threshold keeps LMP dating.</li>
     <li><strong>Direction does not matter.</strong> The rule applies whether the ultrasound is ahead of or behind the LMP.</li>
   </ul>
@@ -255,7 +255,8 @@
   <h2>Worked examples</h2>
   <div class="tablewrap"><table>
     <tr><th>GA by LMP</th><th>GA by ultrasound</th><th>Difference</th><th>Threshold</th><th>Decision</th></tr>
-    <tr><td>9w1d</td><td>8w2d</td><td>6 days</td><td>&gt;5</td><td>Redate to ultrasound</td></tr>
+    <tr><td>8w5d</td><td>7w6d</td><td>6 days</td><td>&gt;5</td><td>Redate to ultrasound</td></tr>
+    <tr><td>9w1d</td><td>8w2d</td><td>6 days</td><td>&gt;7</td><td>Keep LMP dating (the window follows the LMP: 9w1d)</td></tr>
     <tr><td>12w6d</td><td>12w0d</td><td>6 days</td><td>&gt;7</td><td>Keep LMP dating</td></tr>
     <tr><td>21w4d</td><td>20w0d</td><td>11 days</td><td>&gt;10</td><td>Redate to ultrasound</td></tr>
     <tr><td>24w0d</td><td>26w0d</td><td>14 days</td><td>&gt;14</td><td>Keep LMP dating (14 is not more than 14)</td></tr>
@@ -265,9 +266,9 @@
   <h2>What if LMP and ultrasound are 2 weeks apart?</h2>
   <p>A 14-day difference means different things at different stages:</p>
   <ul>
-    <li><strong>Ultrasound before 22w0d:</strong> 14 days exceeds the threshold (5, 7 or 10 days) → redate to ultrasound.</li>
-    <li><strong>Ultrasound at 22w0d–27w6d:</strong> 14 days does not exceed 14 → keep LMP dating.</li>
-    <li><strong>Ultrasound at 28w0d or later:</strong> below the 21-day threshold → keep LMP dating.</li>
+    <li><strong>Before 22w0d by LMP:</strong> 14 days exceeds the threshold (5, 7 or 10 days) → redate to ultrasound.</li>
+    <li><strong>At 22w0d–27w6d by LMP:</strong> 14 days does not exceed 14 → keep LMP dating.</li>
+    <li><strong>At 28w0d or later by LMP:</strong> below the 21-day threshold → keep LMP dating.</li>
   </ul>
 
 
@@ -319,7 +320,7 @@
     <h3>Is the ultrasound due date more accurate than the LMP due date?</h3>
     <p>First-trimester ultrasound (crown–rump length up to 13w6d) is the most accurate method, at about ±5–7 days. LMP dating depends on recall and a 28-day-cycle assumption.</p>
     <h3>What if my LMP and ultrasound are 2 weeks apart?</h3>
-    <p>If the ultrasound was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d–27w6d or later, 14 days does not exceed the threshold and LMP dating is kept.</p>
+    <p>If the gestational age by LMP was before 22w0d, a 14-day difference exceeds the ACOG threshold and the pregnancy is redated. At 22w0d or later by LMP, 14 days does not exceed the threshold and LMP dating is kept.</p>
     <h3>Can the due date change after a later ultrasound?</h3>
     <p>Once the EDD is established, ACOG reserves subsequent changes for rare circumstances, so later scans do not routinely re-date the pregnancy.</p>
     <h3>What does suboptimally dated mean?</h3>
@@ -335,18 +336,17 @@
   <h2>Methodology &amp; sources</h2>
   <ul>
     <li>Both gestational ages are converted to days (weeks &times; 7 + days); the absolute difference is compared with the threshold.</li>
-    <li>The threshold window is selected by the <strong>ultrasound</strong> gestational age, as in the ACOG table.</li>
+    <li>The threshold window is selected by the gestational age <strong>by LMP</strong>, as in the ACOG table (footnote: “Based on LMP”). Corrected on January 1, 2027: this page previously used the ultrasound gestational age, which could change the result when the two ages fell on different sides of 9w0d, 16w0d, 22w0d or 28w0d.</li>
     <li>Redating is recommended only when the difference <strong>exceeds</strong> the threshold; a difference equal to it keeps LMP dating.</li>
   </ul>
   <p>Source: Methods for Estimating the Due Date. <em>ACOG Committee Opinion No.&nbsp;700</em>, May 2017, reaffirmed 2025.
-  All arithmetic runs in your browser; nothing you enter is sent anywhere. The same rules power the
-  Partus iOS app. This page is a reference tool for healthcare professionals. It does not provide
+  All arithmetic runs in your browser; nothing you enter is sent anywhere. This page is a reference tool for healthcare professionals. It does not provide
   medical advice or diagnosis.</p>
     <p><strong>Further references:</strong></p>
   <ol>
     <li>American College of Obstetricians and Gynecologists. Management of Suboptimally Dated Pregnancies. <em>Committee Opinion No.&nbsp;688</em>. 2017.</li>
   </ol>
-  <p class="reviewed">Last reviewed: <time datetime="2026-12-07">December 7, 2026</time> &middot; Published by 55DIGITS LLC &middot;
+  <p class="reviewed">Last reviewed: <time datetime="2027-01-01">January 1, 2027</time> &middot; Published by 55DIGITS LLC &middot;
   Corrections: <a href="mailto:ep@tommano.com">ep@tommano.com</a></p>
   </div>
 </main>
@@ -374,11 +374,11 @@
   fill(lw, 44, 'w', 8); fill(ld, 6, 'd', 3);
   fill(uw, 44, 'w', 7); fill(ud, 6, 'd', 4);
 
-  function threshold(us) {           // mirrors ACOG CO 700 / RedatingRules.swift
-    if (us < 63) return 5;
-    if (us < 112) return 7;
-    if (us < 154) return 10;
-    if (us < 196) return 14;
+  function threshold(g) {            // g = days by LMP (ACOG CO 700, Table 1: "Based on LMP")
+    if (g < 63) return 5;
+    if (g < 112) return 7;
+    if (g < 154) return 10;
+    if (g < 196) return 14;
     return 21;
   }
   function ga(d) { return Math.floor(d / 7) + 'w' + (d % 7) + 'd'; }
@@ -386,19 +386,19 @@
   function calc() {
     var lmp = (+lw.value) * 7 + (+ld.value);
     var us  = (+uw.value) * 7 + (+ud.value);
-    var thr = threshold(us);
+    var thr = threshold(lmp);
     var diff = Math.abs(lmp - us);
     var redate = diff > thr;
     var rows = document.querySelectorAll('#thr tr[data-min]');
     rows.forEach(function (r) {
-      var on = us >= +r.dataset.min && us <= +r.dataset.max;
+      var on = lmp >= +r.dataset.min && lmp <= +r.dataset.max;
       r.classList.toggle('active', on);
     });
     out.className = 'verdict ' + (redate ? 'redate' : 'keep');
     out.innerHTML = '<h3>' + (redate ? 'Redate — adopt ultrasound dating.' : 'Keep LMP dating.') + '</h3>' +
       '<p>Difference: <b>' + diff + ' day' + (diff === 1 ? '' : 's') + '</b> (' + ga(lmp) + ' by LMP vs ' +
       ga(us) + ' by ultrasound).</p>' +
-      '<p>Threshold at ultrasound GA ' + ga(us) + ': <b>more than ' + thr + ' days</b>. ' +
+      '<p>Threshold at ' + ga(lmp) + ' by LMP' + ': <b>more than ' + thr + ' days</b>. ' +
       (redate ? diff + ' &gt; ' + thr + ', so the pregnancy is redated per ACOG CO 700.'
               : diff + ' &le; ' + thr + ', so the dates agree and LMP dating stands.') + '</p>';
   }
