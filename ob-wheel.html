@@ -453,9 +453,9 @@
     [0,   'LMP — dating starts'],
     [98,  'Second trimester begins (14w0d)'],
     [140, 'Anatomy scan window (18–22w)'],
-    [168, 'Viability threshold (24w0d)'],
+    [168, '24 weeks (24w0d): outcomes near viability vary with the clinical situation'],
     [196, 'Third trimester begins (28w0d)'],
-    [252, 'Weekly-visit range begins (36w0d)'],
+    [252, '36 weeks (36w0d): visits often become weekly'],
     [259, 'Early term (37w0d)'],
     [273, 'Full term (39w0d)'],
     [280, 'Estimated due date (40w0d)'],
@@ -486,7 +486,8 @@
   function calc() {
     dateLabel.textContent = labelFor(mode.value);
     var d = parse(theDate);
-    if (!d) return;
+    while (mst.rows.length > 1) mst.deleteRow(1);
+    if (!d) { ['oLmp','oEdd','oGa','oTri'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var lmp;
     if (mode.value === 'lmp') lmp = d;
     else if (mode.value === 'edd') lmp = addDays(d, -280);
@@ -504,7 +505,6 @@
       oTri.textContent = '—';
     }
 
-    while (mst.rows.length > 1) mst.deleteRow(1);
     MILESTONES.forEach(function (m) {
       var r = mst.insertRow(-1);
       var date = addDays(lmp, m[0]);
@@ -525,7 +525,7 @@
 
   function calcReverse() {
     var d = parse(rDate);
-    if (!d) return;
+    if (!d) { ['rLmp','rEdd'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var days = (+rw.value)*7 + (+rd.value);
     var lmp = addDays(d, -days);
     rLmp.textContent = fmt(lmp);

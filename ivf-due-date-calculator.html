@@ -383,7 +383,7 @@
 
   function calc() {
     var d = parse(tDate);
-    if (!d) return;
+    if (!d) { ['oEdd','oLmp','oGa','oTri'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var edd = addDays(d, OFFSET[transferDay]);
     var lmp = addDays(edd, -280);
     var ga = Math.round((today0() - lmp) / DAY);

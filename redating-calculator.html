@@ -394,13 +394,20 @@
       var on = lmp >= +r.dataset.min && lmp <= +r.dataset.max;
       r.classList.toggle('active', on);
     });
+    if (us < 35) {                   // before 5w0d there is nothing to measure
+      out.className = 'verdict keep';
+      out.innerHTML = '<h3>Check the ultrasound age.</h3><p>An embryo is usually first measurable at about 6 weeks.</p>';
+      return;
+    }
+    var note = redate && Math.max(lmp, us) >= 196
+      ? '<p><b>Third trimester:</b> a small fetus may be growth-restricted, not misdated. Check the full clinical picture first.</p>' : '';
     out.className = 'verdict ' + (redate ? 'redate' : 'keep');
     out.innerHTML = '<h3>' + (redate ? 'Redate — adopt ultrasound dating.' : 'Keep LMP dating.') + '</h3>' +
       '<p>Difference: <b>' + diff + ' day' + (diff === 1 ? '' : 's') + '</b> (' + ga(lmp) + ' by LMP vs ' +
       ga(us) + ' by ultrasound).</p>' +
       '<p>Threshold at ' + ga(lmp) + ' by LMP' + ': <b>more than ' + thr + ' days</b>. ' +
       (redate ? diff + ' &gt; ' + thr + ', so the pregnancy is redated per ACOG CO 700.'
-              : diff + ' &le; ' + thr + ', so the dates agree and LMP dating stands.') + '</p>';
+              : diff + ' &le; ' + thr + ', so the dates agree and LMP dating stands.') + '</p>' + note;
   }
   [lw, ld, uw, ud].forEach(function (s) { s.addEventListener('change', calc); });
   calc();
