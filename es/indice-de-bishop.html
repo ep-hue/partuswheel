@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Índice de Bishop: calculadora y tabla de puntuación (0–13)</title>
-<meta name="description" content="Calculadora del índice de Bishop: dilatación, borramiento, altura de la presentación, consistencia y posición. Total de 0 a 13 con interpretación y tabla.">
+<title>Escala de Bishop: calculadora y tabla del índice (0–13)</title>
+<meta name="description" content="Calculadora de la escala de Bishop (índice de Bishop): cinco parámetros del cuello uterino, total de 0 a 13, tabla de puntuación e interpretación.">
 <link rel="canonical" href="https://partuswheel.app/es/indice-de-bishop.html">
 <link rel="alternate" hreflang="en" href="https://partuswheel.app/bishop-score-calculator.html">
 <link rel="alternate" hreflang="es" href="https://partuswheel.app/es/indice-de-bishop.html">
@@ -14,8 +14,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Partus">
 <meta property="og:locale" content="es_LA">
-<meta property="og:title" content="Calculadora del índice de Bishop">
-<meta property="og:description" content="Calculadora del índice de Bishop: dilatación, borramiento, altura de la presentación, consistencia y posición. Total de 0 a 13 con interpretación y tabla.">
+<meta property="og:title" content="Escala de Bishop: calculadora del índice de Bishop">
+<meta property="og:description" content="Calculadora de la escala de Bishop (índice de Bishop): cinco parámetros del cuello uterino, total de 0 a 13, tabla de puntuación e interpretación.">
 <meta property="og:url" content="https://partuswheel.app/es/indice-de-bishop.html">
 <meta property="og:image" content="https://partuswheel.app/og-partus.jpg">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Calculadora del índice de Bishop",
+  "name": "Calculadora de la escala de Bishop",
+  "alternateName": ["Calculadora del índice de Bishop", "Test de Bishop"],
   "inLanguage": "es",
   "applicationCategory": "MedicalApplication",
   "operatingSystem": "Any (web)",
@@ -52,15 +53,23 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Qué es el índice de Bishop?",
+      "name": "¿Qué es la escala de Bishop?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama test o puntuación de Bishop."
+        "text": "Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama índice, test o puntuación de Bishop."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cómo se calcula el índice de Bishop?",
+      "name": "¿Es lo mismo la escala de Bishop que el índice de Bishop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Escala, índice, test y puntuación de Bishop son nombres de la misma valoración de 0 a 13. El índice simplificado es otra versión: usa tres parámetros y llega a 9."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la escala de Bishop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Puntúe cada hallazgo según la tabla y sume: dilatación 0–3, borramiento 0–3, altura de la presentación 0–3, consistencia 0–2 y posición 0–2."
@@ -163,13 +172,13 @@
 <body>
 
 <div class="hero">
-  <h1>Calculadora del índice de Bishop</h1>
+  <h1>Escala de Bishop: calculadora del índice de Bishop</h1>
   <p>Valore el cuello uterino antes de la inducción del parto. Elija una opción en cada fila y el total se actualiza al instante.</p>
 </div>
 
 <main>
   <p class="lang"><a href="/bishop-score-calculator.html" hreflang="en" lang="en">English version</a></p>
-  <div class="qa"><b class="lbl">Respuesta rápida</b><p>Índice de Bishop = dilatación (0–3) + borramiento (0–3) + altura de la presentación (0–3) + consistencia (0–2) + posición (0–2), total de <strong>0 a 13</strong>. La convención más usada: <strong>6 o menos</strong> = cuello desfavorable; <strong>8 o más</strong> = cuello favorable (NICE NG207). No hay un punto de corte universal (ACOG, 2025).</p></div>
+  <div class="qa"><b class="lbl">Respuesta rápida</b><p>Escala de Bishop (o índice de Bishop) = dilatación (0–3) + borramiento (0–3) + altura de la presentación (0–3) + consistencia (0–2) + posición (0–2), total de <strong>0 a 13</strong>. La convención más usada: <strong>6 o menos</strong> = cuello desfavorable; <strong>8 o más</strong> = cuello favorable (NICE NG207). No hay un punto de corte universal (ACOG, 2025).</p></div>
 
   <div class="calc">
     <div class="q"><span class="lbl">Dilatación<span>cm</span></span>
@@ -200,7 +209,7 @@
     </div>
   </aside>
 
-  <h2>Tabla del índice de Bishop</h2>
+  <h2>Tabla de la escala de Bishop</h2>
   <div class="tablewrap"><table>
     <tr><th>Parámetro</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
     <tr><td>Dilatación (cm)</td><td>Cerrado</td><td>1–2</td><td>3–4</td><td>&ge;5</td></tr>
@@ -209,7 +218,8 @@
     <tr><td>Consistencia</td><td>Firme</td><td>Media</td><td>Blanda</td><td>—</td></tr>
     <tr><td>Posición</td><td>Posterior</td><td>Media</td><td>Anterior</td><td>—</td></tr>
   </table></div>
-  <p class="fine">La altura de la presentación se mide respecto a las espinas ciáticas. Algunas tablas usan los planos I a IV en
+  <p class="fine">La altura de la presentación se mide respecto a las espinas ciáticas. Algunas tablas usan los
+  <a href="/es/planos-de-hodge.html">planos de Hodge</a> (I a IV) en
   lugar de la escala de &minus;3 a +3, por ejemplo la del
   <a href="https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/documentos/publicaciones/MSP_MANUAL_RECOMENDACIONES_MANEJO_SIT_OBSTETRICAS_VINC_CESAREAS_EVITABLES.pdf">Ministerio de Salud Pública de Uruguay</a>.</p>
 
@@ -236,9 +246,11 @@
 
   <div class="faq">
     <h2>Preguntas frecuentes</h2>
-    <h3>¿Qué es el índice de Bishop?</h3>
-    <p>Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama test o puntuación de Bishop.</p>
-    <h3>¿Cómo se calcula el índice de Bishop?</h3>
+    <h3>¿Qué es la escala de Bishop?</h3>
+    <p>Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama índice, test o puntuación de Bishop.</p>
+    <h3>¿Es lo mismo la escala de Bishop que el índice de Bishop?</h3>
+    <p>Sí. Escala, índice, test y puntuación de Bishop son nombres de la misma valoración de 0 a 13. El índice simplificado es otra versión: usa tres parámetros y llega a 9.</p>
+    <h3>¿Cómo se calcula la escala de Bishop?</h3>
     <p>Puntúe cada hallazgo según la tabla y sume: dilatación 0–3, borramiento 0–3, altura de la presentación 0–3, consistencia 0–2 y posición 0–2.</p>
     <h3>¿Qué índice de Bishop es favorable para la inducción?</h3>
     <p>La convención más usada considera favorable 8 o más y desfavorable 6 o menos (NICE NG207). El ACOG (2025) recuerda que no existe una definición aceptada por todos.</p>
@@ -266,6 +278,7 @@
 <footer>&copy; 2027 55DIGITS LLC &middot; <a href="/">partuswheel.app</a> (en inglés) &middot;
 <a href="/es/calculadora-fum-gestograma.html">Calculadora FUM y gestograma</a> &middot;
 <a href="/es/fecha-de-parto-fiv.html">Fecha de parto tras FIV</a> &middot;
+<a href="/es/planos-de-hodge.html">Planos de Hodge</a> &middot;
 <a href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-bishop&amp;mt=8">Partus en el App Store</a></footer>
 
 <script>
