@@ -365,14 +365,15 @@
   var mode = $('mode'), theDate = $('theDate'), mst = $('mst');
   function calc() {
     $('dateLabel').textContent = L[mode.value];
-    var d = parse(theDate); if (!d) return;
+    var d = parse(theDate);
+    while (mst.rows.length > 1) mst.deleteRow(1);
+    if (!d) { ['oLmp','oEdd','oGa','oTri'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var lmp = mode.value === 'lmp' ? d : addDays(d, mode.value === 'edd' ? -280 : -14);
     var ga = Math.round((today0() - lmp) / DAY), ok = ga >= 0 && ga <= 308;
     $('oLmp').textContent = fmt(lmp);
     $('oEdd').textContent = fmt(addDays(lmp, 280));
     $('oGa').textContent = ok ? gaLong(ga) : '—';
     $('oTri').textContent = ok ? tri(ga) : '—';
-    while (mst.rows.length > 1) mst.deleteRow(1);
     M.forEach(function (m) {
       var r = mst.insertRow(-1);
       r.insertCell(0).textContent = gaShort(m[0]);
@@ -385,7 +386,7 @@
   for (i = 0; i <= 44; i++) { o = document.createElement('option'); o.value = i; o.textContent = pl(i, 'semana', 'semanas'); if (i === 12) o.selected = true; rw.appendChild(o); }
   for (i = 0; i <= 6; i++) { o = document.createElement('option'); o.value = i; o.textContent = pl(i, 'día', 'días'); rd.appendChild(o); }
   function rev() {
-    var d = parse(rDate); if (!d) return;
+    var d = parse(rDate); if (!d) { ['rLmp','rEdd'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var lmp = addDays(d, -(rw.value*7 + +rd.value));
     $('rLmp').textContent = fmt(lmp); $('rEdd').textContent = fmt(addDays(lmp, 280));
   }

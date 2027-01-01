@@ -314,7 +314,7 @@
   var OFFSET = { 3:263, 5:261, 6:260 }, day = 5, tDate = $('tDate');
   var btns = document.querySelectorAll('.seg button');
   function calc() {
-    var d = parse(tDate); if (!d) return;
+    var d = parse(tDate); if (!d) { ['oEdd','oLmp','oGa','oTri'].forEach(function (i) { document.getElementById(i).textContent = '—'; }); return; }
     var edd = addDays(d, OFFSET[day]), lmp = addDays(edd, -280);
     var ga = Math.round((today0() - lmp) / DAY), ok = ga >= 0 && ga <= 308;
     $('oEdd').textContent = fmt(edd); $('oLmp').textContent = fmt(lmp);
