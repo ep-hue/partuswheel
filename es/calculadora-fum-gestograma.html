@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora FUM y fecha probable de parto: gestograma online</title>
+<meta name="description" content="Calculadora FUM: introduzca la última menstruación y obtenga la fecha probable de parto, las semanas de gestación hoy y el trimestre. Gestograma online gratis.">
+<link rel="canonical" href="https://partuswheel.app/es/calculadora-fum-gestograma.html">
+<link rel="alternate" hreflang="en" href="https://partuswheel.app/ob-wheel.html">
+<link rel="alternate" hreflang="es" href="https://partuswheel.app/es/calculadora-fum-gestograma.html">
+<link rel="alternate" hreflang="x-default" href="https://partuswheel.app/ob-wheel.html">
+<link rel="icon" type="image/png" href="/icon.png">
+<meta name="apple-itunes-app" content="app-id=6796027980">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Partus">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Calculadora FUM y gestograma online">
+<meta property="og:description" content="Calculadora FUM: introduzca la última menstruación y obtenga la fecha probable de parto, las semanas de gestación hoy y el trimestre. Gestograma online gratis.">
+<meta property="og:url" content="https://partuswheel.app/es/calculadora-fum-gestograma.html">
+<meta property="og:image" content="https://partuswheel.app/og-partus.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Partus: Pregnancy Wheel en iPhone">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora FUM y gestograma online",
+  "inLanguage": "es",
+  "applicationCategory": "MedicalApplication",
+  "operatingSystem": "Any (web)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://partuswheel.app/es/calculadora-fum-gestograma.html",
+  "description": "Calcula la fecha probable de parto, la edad gestacional, el trimestre y las fechas clave del embarazo a partir de la FUM, la FPP o la fecha de concepción.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "55DIGITS LLC",
+    "url": "https://partuswheel.app/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la fecha probable de parto con la FUM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sume 280 días (40 semanas) al primer día de la última menstruación. Ejemplo: con FUM del 1 de marzo de 2026, la fecha probable de parto es el 6 de diciembre de 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calculan las semanas de gestación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cuente los días desde el primer día de la última menstruación hasta hoy y divídalos entre 7. El resultado son las semanas y el resto son los días: 106 días son 15 semanas y 1 día (15+1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿FUM y FUR son lo mismo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. FUM (fecha de la última menstruación) y FUR (fecha de la última regla) son la misma fecha: el primer día del último sangrado menstrual, no el último."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es un gestograma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es la rueda obstétrica: dos discos que convierten la FUM en la fecha probable de parto y en semanas de gestación sin hacer cuentas. Esta página hace el mismo cálculo en línea."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si los ciclos son irregulares o no se recuerda la FUM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El cálculo con la FUM pierde fiabilidad, porque supone ciclos de 28 días. En ese caso la ecografía del primer trimestre (hasta 13+6) es el método más exacto, según el ACOG."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Edad gestacional y edad fetal son lo mismo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La edad gestacional se cuenta desde la FUM y la edad fetal, desde la concepción: unas 2 semanas menos. En la clínica se usa la edad gestacional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula en un embarazo por FIV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir de la transferencia embrionaria, no de la FUM. Use la calculadora de fecha de parto tras FIV."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { --navy:#0d1420; --card:#1a2332; --teal:#0A84A0;
+          --lmp:#2E9E6B; --usg:#D4548E; --edd:#7A5FD0; --ga:#D97A2B; }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         margin:0; color:#1c2733; line-height:1.6; background:#fff; }
+  .hero { background:var(--navy); color:#fff; padding:44px 20px 36px; text-align:center; }
+  .hero h1 { font-size:1.6em; margin:0 0 8px; }
+  .hero p { color:#aeb8c8; max-width:560px; margin:0 auto; font-size:1em; }
+  main { max-width:640px; margin:0 auto; padding:28px 20px 20px; }
+  .calc { background:#f4f6f9; border:1px solid #e2e7ee; border-radius:14px; padding:20px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:10px 0; }
+  .row label { flex:1 1 200px; font-weight:600; font-size:.95em; }
+  .row .inputs { display:flex; gap:8px; }
+  select, input[type=date] { font-size:1em; padding:8px 10px; border-radius:8px;
+         border:1px solid #c7cfda; background:#fff; font-family:inherit; }
+  .legend { font-size:.8em; color:#6b7280; margin-top:2px; font-weight:400; display:block; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; }
+  .card { border-radius:12px; padding:12px 14px; color:#fff; }
+  .card .k { font-size:.72em; text-transform:uppercase; letter-spacing:.06em; opacity:.85; }
+  .card .v { font-size:1.15em; font-weight:700; margin-top:2px; }
+  .card.lmp { background:var(--lmp); } .card.edd { background:var(--edd); }
+  .card.ga  { background:var(--ga); }  .card.tri { background:var(--teal); }
+  @media (max-width:480px){ .cards { grid-template-columns:1fr; } }
+  table { border-collapse:collapse; width:100%; margin:18px 0; font-size:.92em; }
+  th, td { border:1px solid #e2e7ee; padding:7px 10px; text-align:left; }
+  th { background:#f4f6f9; }
+  tr.active td { background:#fff3e6; font-weight:600; }
+  h2 { font-size:1.15em; margin-top:2em; }
+  .cta { background:var(--navy); color:#fff; border-radius:14px; padding:20px; margin:26px 0; text-align:center; }
+  .cta p { color:#aeb8c8; margin:6px 0 14px; font-size:.95em; }
+  .store-btn { display:inline-block; background:#fff; color:var(--navy); font-weight:600;
+               padding:11px 22px; border-radius:11px; text-decoration:none; }
+  .faq h3 { font-size:1em; margin:1.2em 0 .2em; }
+  .faq p { margin:.2em 0; color:#4b5563; font-size:.95em; }
+  .fine { font-size:.85em; color:#6b7280; }
+  a { color:var(--teal); }
+  .hero a { color:#8fd3e8; }
+  .qa { background:#eef6f9; border-left:4px solid var(--teal); border-radius:10px;
+        padding:12px 16px; margin:0 0 20px; font-size:.97em; }
+  .qa b.lbl { display:block; font-size:.75em; text-transform:uppercase; letter-spacing:.06em;
+        color:var(--teal); margin-bottom:2px; }
+  .qa p { margin:0; }
+  .method p, .method li { font-size:.9em; color:#4b5563; }
+  .method ul { padding-left:1.2em; margin:.4em 0; }
+  .reviewed { font-size:.85em; color:#6b7280; margin-top:.8em; }
+  footer { margin:3em 0 2em; font-size:.85em; color:#6b7280; text-align:center; }
+
+  .tablewrap { overflow-x:auto; }
+  .guide h3 { font-size:1.02em; margin:1.4em 0 .3em; }
+  .related { font-size:.95em; } .related li { margin:.25em 0; }
+
+  /* App block (16.12.2026) */
+  .app-cta { display:flex; gap:18px; align-items:center; background:var(--navy); color:#fff;
+             border-radius:16px; padding:18px; margin:22px 0; }
+  .app-shot { width:150px; height:auto; border-radius:12px; flex:0 0 auto; }
+  .app-txt b { display:block; font-size:1.05em; margin-bottom:4px; }
+  .app-txt p { margin:.3em 0; color:#cfd8e3; font-size:.93em; }
+  .app-txt p.app-price { color:#8fd3e3; font-size:.85em; }
+  .app-btn { display:inline-block; background:#fff; color:var(--navy); font-weight:600;
+             padding:10px 18px; border-radius:11px; text-decoration:none; margin-top:6px; }
+  .app-qr { display:none; align-items:center; gap:10px; margin-top:10px; font-size:.8em; color:#aeb8c8; }
+  .app-qr svg { width:88px; height:88px; background:#fff; border-radius:6px; flex:0 0 auto; }
+  @media (hover:hover) and (pointer:fine) { .app-qr { display:flex; } }
+  @media (max-width:480px) { .app-cta { gap:12px; padding:14px; } .app-shot { width:108px; } }
+
+  .tablewrap { overflow-x:auto; }
+  .lang { text-align:right; font-size:.85em; margin:-12px 0 12px; }
+  .row .inputs { flex-wrap:wrap; }
+  select { max-width:100%; }
+  @media (max-width:480px) { table { font-size:.84em; } th, td { padding:6px 5px; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Calculadora FUM: fecha probable de parto y semanas de gestación</h1>
+  <p>Un gestograma (rueda obstétrica) en línea para profesionales de la salud. Introduzca la FUM, la fecha probable de parto o la fecha de concepción y obtenga todas las demás.</p>
+</div>
+
+<main>
+  <p class="lang"><a href="/ob-wheel.html" hreflang="en" lang="en">English version</a></p>
+  <div class="qa"><b class="lbl">Respuesta rápida</b><p>Fecha probable de parto (FPP) = primer día de la última menstruación (FUM) <strong>+ 280 días</strong>, es decir, 40 semanas. Desde la concepción, <strong>+ 266 días</strong>. La edad gestacional son los días transcurridos desde la FUM, en semanas y días.</p></div>
+
+  <div class="calc">
+    <div class="row">
+      <label for="mode">Dato conocido<span class="legend">la fecha de la que parte</span></label>
+      <span class="inputs">
+        <select id="mode">
+          <option value="lmp" selected>Última menstruación (FUM)</option>
+          <option value="edd">Fecha probable de parto (FPP)</option>
+          <option value="con">Fecha de concepción</option>
+        </select>
+      </span>
+    </div>
+    <div class="row">
+      <label id="dateLabel" for="theDate">Primer día de la última menstruación</label>
+      <span class="inputs"><input type="date" id="theDate"></span>
+    </div>
+    <div class="cards" aria-live="polite">
+      <div class="card edd"><div class="k">Fecha probable de parto</div><div class="v" id="oEdd">—</div></div>
+      <div class="card ga"><div class="k">Edad gestacional hoy</div><div class="v" id="oGa">—</div></div>
+      <div class="card lmp"><div class="k">FUM</div><div class="v" id="oLmp">—</div></div>
+      <div class="card tri"><div class="k">Trimestre</div><div class="v" id="oTri">—</div></div>
+    </div>
+  </div>
+
+  <aside class="app-cta" aria-label="Aplicación Partus para iPhone y iPad">
+    <img class="app-shot" src="/app-wheel.jpg" width="150" height="325" loading="lazy" alt="Aplicación Partus en inglés: FUM, fecha de parto y edad gestacional en una pantalla">
+    <div class="app-txt">
+      <b>La misma calculadora en su iPhone, sin conexión</b>
+      <p>FUM, fecha probable de parto, edad gestacional y concepción en una sola pantalla. Cambie cualquiera y las demás se recalculan.</p>
+      <p class="app-price">Descarga gratuita. El gestograma es gratis. La aplicación está en inglés.</p>
+      <a class="app-btn" href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-fum-top&amp;mt=8">Descargar en el App Store</a>
+      <div class="app-qr"><svg role="img" aria-label="Código QR: Partus en el App Store" viewBox="0 0 45 45" class="segno"><path fill="#fff" d="M0 0h45v45h-45z"/><path class="qrline" stroke="#0d1420" d="M2 2.5h7m2 0h2m1 0h3m1 0h6m1 0h1m1 0h2m4 0h1m2 0h7m-41 1h1m5 0h1m4 0h1m4 0h2m2 0h2m3 0h3m2 0h1m3 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h2m1 0h3m2 0h1m1 0h2m3 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h3m1 0h1m4 0h2m1 0h1m2 0h2m2 0h1m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h3m2 0h2m1 0h1m1 0h2m2 0h3m3 0h1m2 0h2m1 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m3 0h1m1 0h1m2 0h2m1 0h1m3 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h2m1 0h1m1 0h1m7 0h1m1 0h1m2 0h2m4 0h1m-33 1h1m1 0h5m3 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h3m2 0h1m4 0h5m-39 1h4m5 0h3m1 0h1m1 0h2m2 0h3m1 0h2m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h3m-40 1h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h3m2 0h1m1 0h2m4 0h2m1 0h1m2 0h1m1 0h3m2 0h1m-37 1h2m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h4m6 0h1m2 0h2m4 0h1m1 0h2m-39 1h2m1 0h5m1 0h1m1 0h8m3 0h2m2 0h2m1 0h1m1 0h1m3 0h3m-40 1h6m2 0h4m1 0h1m1 0h1m1 0h1m3 0h2m2 0h3m4 0h1m1 0h3m3 0h1m-40 1h2m1 0h1m1 0h1m4 0h1m3 0h2m3 0h5m1 0h3m2 0h1m1 0h1m2 0h2m1 0h1m-40 1h1m1 0h2m4 0h3m5 0h1m4 0h3m2 0h2m3 0h2m1 0h2m1 0h1m1 0h1m-37 1h1m2 0h2m3 0h1m1 0h3m1 0h2m1 0h1m1 0h12m1 0h1m1 0h2m-39 1h1m1 0h1m2 0h1m3 0h3m6 0h3m1 0h3m1 0h1m1 0h2m1 0h1m2 0h7m-41 1h3m2 0h4m2 0h1m2 0h2m2 0h1m3 0h1m1 0h1m2 0h3m6 0h2m-38 1h1m1 0h1m5 0h1m1 0h1m2 0h3m3 0h2m2 0h2m1 0h1m2 0h2m5 0h1m3 0h1m-40 1h1m1 0h2m1 0h2m5 0h1m1 0h1m2 0h1m1 0h3m4 0h1m4 0h2m1 0h1m1 0h2m1 0h1m-39 1h1m7 0h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h5m1 0h2m1 0h2m-41 1h3m2 0h4m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m6 0h2m1 0h1m1 0h2m2 0h1m1 0h1m-36 1h1m1 0h1m1 0h1m2 0h1m3 0h2m2 0h1m2 0h2m1 0h1m3 0h1m1 0h2m3 0h3m1 0h2m-40 1h1m2 0h6m2 0h2m1 0h3m1 0h1m2 0h5m2 0h1m3 0h1m1 0h1m2 0h1m-39 1h1m1 0h3m7 0h3m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m2 0h1m1 0h2m2 0h1m-41 1h1m2 0h2m1 0h2m1 0h2m1 0h2m3 0h1m2 0h1m3 0h7m1 0h3m-35 1h2m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m3 0h2m8 0h4m2 0h2m-37 1h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h3m-40 1h1m1 0h3m2 0h1m3 0h2m3 0h2m2 0h3m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m3 0h1m-41 1h1m2 0h1m1 0h2m1 0h1m4 0h1m1 0h1m3 0h1m5 0h2m3 0h1m2 0h2m1 0h1m-37 1h1m1 0h3m3 0h1m1 0h1m1 0h2m1 0h1m3 0h4m1 0h1m1 0h1m1 0h1m4 0h2m1 0h2m1 0h1m-40 1h1m1 0h1m2 0h2m2 0h3m2 0h1m2 0h1m1 0h1m4 0h3m2 0h2m1 0h8m-32 1h1m2 0h2m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1m2 0h1m1 0h3m3 0h1m2 0h2m-41 1h7m2 0h2m2 0h2m2 0h1m2 0h2m3 0h3m2 0h3m1 0h1m1 0h2m1 0h1m-40 1h1m5 0h1m1 0h1m2 0h1m4 0h3m1 0h3m2 0h1m2 0h1m3 0h1m3 0h1m2 0h1m-40 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h2m2 0h3m4 0h2m2 0h1m1 0h8m-40 1h1m1 0h3m1 0h1m1 0h1m1 0h1m7 0h2m2 0h3m7 0h2m1 0h1m1 0h2m-39 1h1m1 0h3m1 0h1m1 0h5m2 0h1m4 0h1m1 0h1m4 0h2m1 0h2m1 0h5m-38 1h1m5 0h1m4 0h1m5 0h1m1 0h5m3 0h2m1 0h3m1 0h1m1 0h2m1 0h1m-40 1h7m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h6m1 0h1m3 0h4"/></svg><span>¿Está en una computadora? Escanee el código con la cámara del iPhone para abrir Partus en el App Store.</span></div>
+    </div>
+  </aside>
+
+  <h2>Fechas clave de este embarazo</h2>
+  <div class="tablewrap"><table id="mst">
+    <tr><th>Semanas</th><th>Fecha</th><th>Momento del embarazo</th></tr>
+  </table></div>
+  <p class="fine">Se resalta la semana actual. 14+0 significa 14 semanas y 0 días. Trimestres según el ACOG: primero hasta 13+6,
+  segundo de 14+0 a 27+6, tercero desde 28+0.</p>
+
+  <h2>Calculadora inversa: de las semanas a la FUM</h2>
+  <p class="fine">Si el expediente dice «12 semanas y 0 días el 3 de marzo», aquí obtiene la FUM equivalente y la fecha probable de parto.</p>
+  <div class="calc">
+    <div class="row">
+      <label>Edad gestacional<span class="legend">la que consta en el expediente</span></label>
+      <span class="inputs">
+        <select id="rw" aria-label="Semanas"></select>
+        <select id="rd" aria-label="Días"></select>
+      </span>
+    </div>
+    <div class="row">
+      <label for="rDate">En la fecha</label>
+      <span class="inputs"><input type="date" id="rDate"></span>
+    </div>
+    <div class="cards" aria-live="polite">
+      <div class="card lmp"><div class="k">FUM equivalente</div><div class="v" id="rLmp">—</div></div>
+      <div class="card edd"><div class="k">Fecha probable de parto</div><div class="v" id="rEdd">—</div></div>
+    </div>
+  </div>
+
+  <h2>Cómo se calcula la fecha probable de parto con la FUM</h2>
+  <p>Se suman <strong>280 días (40 semanas)</strong> al primer día de la última menstruación. El cálculo supone ciclos de
+  28 días con ovulación hacia el día 14. Si se conoce la fecha de concepción, se suman 266 días.</p>
+  <p>La <strong>regla de Naegele</strong> es la versión mental: FUM + 7 días − 3 meses + 1 año. Como los meses no tienen la
+  misma duración, puede dar una fecha hasta 3 días posterior a la de los 280 días.</p>
+  <p>Ejemplo con FUM del <strong>1 de marzo de 2026</strong>:</p>
+  <div class="tablewrap"><table>
+    <tr><th>Cálculo</th><th>Resultado</th></tr>
+    <tr><td>FUM + 280 días</td><td>6 de diciembre de 2026</td></tr>
+    <tr><td>Regla de Naegele</td><td>8 de diciembre de 2026</td></tr>
+    <tr><td>Edad gestacional el 15 de junio de 2026</td><td>15 semanas y 1 día</td></tr>
+    <tr><td>Inicio del tercer trimestre (28+0)</td><td>13 de septiembre de 2026</td></tr>
+  </table></div>
+
+  <h2>Qué es un gestograma y cómo se usa</h2>
+  <p>El gestograma, también llamado rueda obstétrica, rueda del embarazo o disco gestacional, son dos discos unidos por el centro:
+  el exterior lleva el calendario y el interior, las semanas de gestación.</p>
+  <ol>
+    <li>Gire el disco interior hasta que la flecha de la FUM señale el primer día de la última menstruación.</li>
+    <li>Lea la fecha probable de parto en la marca de las 40 semanas.</li>
+    <li>Busque la fecha de hoy en el calendario: a su lado está la edad gestacional.</li>
+  </ol>
+  <p>Los discos de papel no siempre son exactos. En un estudio de 2014, solo 10 de 31 dieron la fecha de 280 días, y el error
+  más grande fue de 4 días (Chambliss y Clark). La calculadora de esta página cuenta cada día, también en años bisiestos.</p>
+
+  <h2>¿Y si la ecografía da otra fecha?</h2>
+  <p>El ACOG (Committee Opinion 700) recomienda cambiar a la fecha de la ecografía solo cuando la diferencia con la FUM supera
+  estos límites:</p>
+  <div class="tablewrap"><table>
+    <tr><th>Edad gestacional por FUM</th><th>Cambiar la fecha si la diferencia es de</th></tr>
+    <tr><td>Hasta 8+6</td><td>más de 5 días</td></tr>
+    <tr><td>9+0 a 15+6</td><td>más de 7 días</td></tr>
+    <tr><td>16+0 a 21+6</td><td>más de 10 días</td></tr>
+    <tr><td>22+0 a 27+6</td><td>más de 14 días</td></tr>
+    <tr><td>28+0 o más</td><td>más de 21 días</td></tr>
+  </table></div>
+  <p class="fine">En el tercer trimestre hay que ser prudente: un feto pequeño puede deberse a una restricción del crecimiento y no a
+  una fecha equivocada. Siga el protocolo de su centro o país.</p>
+
+  <div class="cta">
+    <b>Partus: Pregnancy Wheel, el gestograma en su bolsillo.</b>
+    <p>Todas las fechas del embarazo, cambio de fecha por ecografía, FIV e índice de Bishop. Sin cuenta, sin recopilar datos y sin conexión. En inglés.</p>
+    <a class="store-btn" href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-fum&amp;mt=8">Ver Partus en el App&nbsp;Store</a>
+  </div>
+
+  <div class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cómo se calcula la fecha probable de parto con la FUM?</h3>
+    <p>Sume 280 días (40 semanas) al primer día de la última menstruación. Ejemplo: con FUM del 1 de marzo de 2026, la fecha probable de parto es el 6 de diciembre de 2026.</p>
+    <h3>¿Cómo se calculan las semanas de gestación?</h3>
+    <p>Cuente los días desde el primer día de la última menstruación hasta hoy y divídalos entre 7. El resultado son las semanas y el resto son los días: 106 días son 15 semanas y 1 día (15+1).</p>
+    <h3>¿FUM y FUR son lo mismo?</h3>
+    <p>Sí. FUM (fecha de la última menstruación) y FUR (fecha de la última regla) son la misma fecha: el primer día del último sangrado menstrual, no el último.</p>
+    <h3>¿Qué es un gestograma?</h3>
+    <p>Es la rueda obstétrica: dos discos que convierten la FUM en la fecha probable de parto y en semanas de gestación sin hacer cuentas. Esta página hace el mismo cálculo en línea.</p>
+    <h3>¿Qué pasa si los ciclos son irregulares o no se recuerda la FUM?</h3>
+    <p>El cálculo con la FUM pierde fiabilidad, porque supone ciclos de 28 días. En ese caso la ecografía del primer trimestre (hasta 13+6) es el método más exacto, según el ACOG.</p>
+    <h3>¿Edad gestacional y edad fetal son lo mismo?</h3>
+    <p>No. La edad gestacional se cuenta desde la FUM y la edad fetal, desde la concepción: unas 2 semanas menos. En la clínica se usa la edad gestacional.</p>
+    <h3>¿Cómo se calcula en un embarazo por FIV?</h3>
+    <p>A partir de la transferencia embrionaria, no de la FUM. Use la <a href="/es/fecha-de-parto-fiv.html">calculadora de fecha de parto tras FIV</a>.</p>
+  </div>
+
+  <div class="method">
+  <h2>Método y fuentes</h2>
+  <ul>
+    <li>FPP = FUM + 280 días; concepción = FUM + 14 días (ciclo de 28 días).</li>
+    <li>Edad gestacional hoy = hoy − FUM, en días completos.</li>
+    <li>Calculadora inversa: FUM = fecha − edad gestacional documentada.</li>
+  </ul>
+  <p>Fuentes: Methods for Estimating the Due Date. <em>ACOG Committee Opinion No.&nbsp;700</em>, mayo de 2017, reafirmada en 2025. Chambliss LR, Clark SL. Paper gestational age wheels are generally inaccurate. <em>Am J Obstet Gynecol</em>. 2014;210(2):145.e1–145.e4.</p>
+  <p>Todos los cálculos se hacen en su navegador; los datos que introduce no se envían a ningún sitio. Esta página es
+  una herramienta de referencia para profesionales de la salud. No ofrece consejo médico ni diagnóstico.</p>
+  <p class="reviewed">Última actualización: <time datetime="2027-01-01">1 de enero de 2027</time> &middot; Publicado por 55DIGITS LLC &middot;
+  Correcciones: <a href="mailto:ep@tommano.com">ep@tommano.com</a></p>
+  </div>
+</main>
+
+<footer>&copy; 2027 55DIGITS LLC &middot; <a href="/">partuswheel.app</a> (en inglés) &middot;
+<a href="/es/indice-de-bishop.html">Calculadora del índice de Bishop</a> &middot;
+<a href="/es/fecha-de-parto-fiv.html">Fecha de parto tras FIV</a> &middot;
+<a href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-fum&amp;mt=8">Partus en el App Store</a></footer>
+
+<script>
+(function () {
+  var DAY = 86400000;
+  function $(id) { return document.getElementById(id); }
+  function fmt(d) { return d.toLocaleDateString('es', { year:'numeric', month:'short', day:'numeric' }); }
+  function iso(d) { return new Date(d.getTime() - d.getTimezoneOffset()*60000).toISOString().slice(0,10); }
+  function parse(el) { if (!el.value) return null; var p = el.value.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+  function today0() { var t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); }
+  function addDays(d, n) { var r = new Date(d); r.setDate(r.getDate() + n); return r; }
+  function pl(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+  function gaLong(n) { return pl(Math.floor(n/7), 'semana', 'semanas') + ' y ' + pl(n%7, 'día', 'días'); }
+  function gaShort(n) { return Math.floor(n/7) + '+' + (n%7); }
+  function tri(n) { return n < 98 ? 'Primero' : n < 196 ? 'Segundo' : 'Tercero'; }
+
+  var M = [
+    [98,  'Empieza el segundo trimestre'],
+    [126, 'Ecografía morfológica (18 a 22 semanas)'],
+    [196, 'Empieza el tercer trimestre'],
+    [259, 'Término temprano (37+0)'],
+    [273, 'Término completo (39+0)'],
+    [280, 'Fecha probable de parto (40+0)'],
+    [287, 'Término tardío (41+0)'],
+    [294, 'Postérmino (42+0)']
+  ];
+  var L = { lmp:'Primer día de la última menstruación', edd:'Fecha probable de parto', con:'Fecha de concepción' };
+  var mode = $('mode'), theDate = $('theDate'), mst = $('mst');
+  function calc() {
+    $('dateLabel').textContent = L[mode.value];
+    var d = parse(theDate); if (!d) return;
+    var lmp = mode.value === 'lmp' ? d : addDays(d, mode.value === 'edd' ? -280 : -14);
+    var ga = Math.round((today0() - lmp) / DAY), ok = ga >= 0 && ga <= 308;
+    $('oLmp').textContent = fmt(lmp);
+    $('oEdd').textContent = fmt(addDays(lmp, 280));
+    $('oGa').textContent = ok ? gaLong(ga) : '—';
+    $('oTri').textContent = ok ? tri(ga) : '—';
+    while (mst.rows.length > 1) mst.deleteRow(1);
+    M.forEach(function (m) {
+      var r = mst.insertRow(-1);
+      r.insertCell(0).textContent = gaShort(m[0]);
+      r.insertCell(1).textContent = fmt(addDays(lmp, m[0]));
+      r.insertCell(2).textContent = m[1];
+      if (ok && Math.floor(ga/7) === Math.floor(m[0]/7)) r.className = 'active';
+    });
+  }
+  var rw = $('rw'), rd = $('rd'), rDate = $('rDate'), i, o;
+  for (i = 0; i <= 44; i++) { o = document.createElement('option'); o.value = i; o.textContent = pl(i, 'semana', 'semanas'); if (i === 12) o.selected = true; rw.appendChild(o); }
+  for (i = 0; i <= 6; i++) { o = document.createElement('option'); o.value = i; o.textContent = pl(i, 'día', 'días'); rd.appendChild(o); }
+  function rev() {
+    var d = parse(rDate); if (!d) return;
+    var lmp = addDays(d, -(rw.value*7 + +rd.value));
+    $('rLmp').textContent = fmt(lmp); $('rEdd').textContent = fmt(addDays(lmp, 280));
+  }
+  theDate.value = iso(addDays(today0(), -70)); rDate.value = iso(today0());
+  [mode, theDate].forEach(function (e) { e.addEventListener('change', calc); });
+  [rw, rd, rDate].forEach(function (e) { e.addEventListener('change', rev); });
+  calc(); rev();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "28341c57140f4ee3a4fb2a003dbe55ce"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

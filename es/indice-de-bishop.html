@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Índice de Bishop: calculadora y tabla de puntuación (0–13)</title>
+<meta name="description" content="Calculadora del índice de Bishop: dilatación, borramiento, altura de la presentación, consistencia y posición. Total de 0 a 13 con interpretación y tabla.">
+<link rel="canonical" href="https://partuswheel.app/es/indice-de-bishop.html">
+<link rel="alternate" hreflang="en" href="https://partuswheel.app/bishop-score-calculator.html">
+<link rel="alternate" hreflang="es" href="https://partuswheel.app/es/indice-de-bishop.html">
+<link rel="alternate" hreflang="x-default" href="https://partuswheel.app/bishop-score-calculator.html">
+<link rel="icon" type="image/png" href="/icon.png">
+<meta name="apple-itunes-app" content="app-id=6796027980">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Partus">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Calculadora del índice de Bishop">
+<meta property="og:description" content="Calculadora del índice de Bishop: dilatación, borramiento, altura de la presentación, consistencia y posición. Total de 0 a 13 con interpretación y tabla.">
+<meta property="og:url" content="https://partuswheel.app/es/indice-de-bishop.html">
+<meta property="og:image" content="https://partuswheel.app/og-partus.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Partus: Pregnancy Wheel en iPhone">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora del índice de Bishop",
+  "inLanguage": "es",
+  "applicationCategory": "MedicalApplication",
+  "operatingSystem": "Any (web)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://partuswheel.app/es/indice-de-bishop.html",
+  "description": "Calcula el índice de Bishop (0–13) a partir de dilatación, borramiento, altura de la presentación, consistencia y posición del cuello uterino, con su interpretación.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "55DIGITS LLC",
+    "url": "https://partuswheel.app/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué es el índice de Bishop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama test o puntuación de Bishop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula el índice de Bishop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puntúe cada hallazgo según la tabla y sume: dilatación 0–3, borramiento 0–3, altura de la presentación 0–3, consistencia 0–2 y posición 0–2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué índice de Bishop es favorable para la inducción?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La convención más usada considera favorable 8 o más y desfavorable 6 o menos (NICE NG207). El ACOG (2025) recuerda que no existe una definición aceptada por todos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué significa un Bishop de 4, 6 u 8?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la convención de NICE NG207, 4 y 6 son desfavorables y suele considerarse la maduración cervical antes de la oxitocina; 8 es favorable. Decide el protocolo de su centro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el índice de Bishop simplificado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usa solo dilatación, borramiento y altura de la presentación (0–9 puntos). En un estudio de 2011 (Laughon y colaboradores), más de 5 puntos predijo el parto vaginal tan bien como más de 8 en el índice completo."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { --navy:#0d1420; --card:#1a2332; --teal:#0A84A0;
+          --lmp:#2E9E6B; --usg:#D4548E; --edd:#7A5FD0; --ga:#D97A2B; }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         margin:0; color:#1c2733; line-height:1.6; background:#fff; }
+  .hero { background:var(--navy); color:#fff; padding:44px 20px 36px; text-align:center; }
+  .hero h1 { font-size:1.6em; margin:0 0 8px; }
+  .hero p { color:#aeb8c8; max-width:560px; margin:0 auto; font-size:1em; }
+  main { max-width:640px; margin:0 auto; padding:28px 20px 20px; }
+  .calc { background:#f4f6f9; border:1px solid #e2e7ee; border-radius:14px; padding:20px; }
+  .q { margin:0 0 14px; }
+  .q .lbl { font-weight:600; font-size:.95em; display:block; margin-bottom:6px; }
+  .q .lbl span { font-weight:400; color:#6b7280; font-size:.85em; margin-left:6px; }
+  .seg { display:flex; border:1px solid #c7cfda; border-radius:10px; overflow:hidden; background:#fff; }
+  .seg button { flex:1 1 0; border:0; border-left:1px solid #e2e7ee; background:#fff; padding:9px 4px;
+                font-size:.92em; cursor:pointer; font-family:inherit; color:#1c2733; }
+  .seg button:first-child { border-left:0; }
+  .seg button.on { background:var(--teal); color:#fff; font-weight:600; }
+  .result { margin-top:6px; border-radius:12px; padding:16px 18px; color:#fff; text-align:center;
+            background:linear-gradient(135deg, var(--teal), var(--edd)); }
+  .result .total { font-size:2.6em; font-weight:800; line-height:1.1; }
+  .result .interp { font-weight:600; font-size:1.05em; }
+  .result .bd { font-size:.85em; opacity:.85; margin-top:4px; }
+  table { border-collapse:collapse; width:100%; margin:18px 0; font-size:.9em; }
+  th, td { border:1px solid #e2e7ee; padding:7px 8px; text-align:left; }
+  th { background:#f4f6f9; }
+  h2 { font-size:1.15em; margin-top:2em; }
+  .cta { background:var(--navy); color:#fff; border-radius:14px; padding:20px; margin:26px 0; text-align:center; }
+  .cta p { color:#aeb8c8; margin:6px 0 14px; font-size:.95em; }
+  .store-btn { display:inline-block; background:#fff; color:var(--navy); font-weight:600;
+               padding:11px 22px; border-radius:11px; text-decoration:none; }
+  .faq h3 { font-size:1em; margin:1.2em 0 .2em; }
+  .faq p { margin:.2em 0; color:#4b5563; font-size:.95em; }
+  .fine { font-size:.85em; color:#6b7280; }
+  a { color:var(--teal); }
+  .qa { background:#eef6f9; border-left:4px solid var(--teal); border-radius:10px;
+        padding:12px 16px; margin:0 0 20px; font-size:.97em; }
+  .qa b.lbl { display:block; font-size:.75em; text-transform:uppercase; letter-spacing:.06em;
+        color:var(--teal); margin-bottom:2px; }
+  .qa p { margin:0; }
+  .method p, .method li { font-size:.9em; color:#4b5563; }
+  .method ul { padding-left:1.2em; margin:.4em 0; }
+  .reviewed { font-size:.85em; color:#6b7280; margin-top:.8em; }
+  footer { margin:3em 0 2em; font-size:.85em; color:#6b7280; text-align:center; }
+
+  /* App block (16.12.2026) */
+  .app-cta { display:flex; gap:18px; align-items:center; background:var(--navy); color:#fff;
+             border-radius:16px; padding:18px; margin:22px 0; }
+  .app-shot { width:150px; height:auto; border-radius:12px; flex:0 0 auto; }
+  .app-txt b { display:block; font-size:1.05em; margin-bottom:4px; }
+  .app-txt p { margin:.3em 0; color:#cfd8e3; font-size:.93em; }
+  .app-txt p.app-price { color:#8fd3e3; font-size:.85em; }
+  .app-btn { display:inline-block; background:#fff; color:var(--navy); font-weight:600;
+             padding:10px 18px; border-radius:11px; text-decoration:none; margin-top:6px; }
+  .app-qr { display:none; align-items:center; gap:10px; margin-top:10px; font-size:.8em; color:#aeb8c8; }
+  .app-qr svg { width:88px; height:88px; background:#fff; border-radius:6px; flex:0 0 auto; }
+  @media (hover:hover) and (pointer:fine) { .app-qr { display:flex; } }
+  @media (max-width:480px) { .app-cta { gap:12px; padding:14px; } .app-shot { width:108px; } }
+
+  .tablewrap { overflow-x:auto; }
+  .lang { text-align:right; font-size:.85em; margin:-12px 0 12px; }
+  .row .inputs { flex-wrap:wrap; }
+  select { max-width:100%; }
+  @media (max-width:480px) { table { font-size:.84em; } th, td { padding:6px 5px; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Calculadora del índice de Bishop</h1>
+  <p>Valore el cuello uterino antes de la inducción del parto. Elija una opción en cada fila y el total se actualiza al instante.</p>
+</div>
+
+<main>
+  <p class="lang"><a href="/bishop-score-calculator.html" hreflang="en" lang="en">English version</a></p>
+  <div class="qa"><b class="lbl">Respuesta rápida</b><p>Índice de Bishop = dilatación (0–3) + borramiento (0–3) + altura de la presentación (0–3) + consistencia (0–2) + posición (0–2), total de <strong>0 a 13</strong>. La convención más usada: <strong>6 o menos</strong> = cuello desfavorable; <strong>8 o más</strong> = cuello favorable (NICE NG207). No hay un punto de corte universal (ACOG, 2025).</p></div>
+
+  <div class="calc">
+    <div class="q"><span class="lbl">Dilatación<span>cm</span></span>
+      <div class="seg" data-k="dil" role="group" aria-label="Dilatación"><button type="button" data-v="0" aria-pressed="true" class="on">Cerrado</button><button type="button" data-v="1" aria-pressed="false">1–2</button><button type="button" data-v="2" aria-pressed="false">3–4</button><button type="button" data-v="3" aria-pressed="false">&ge;5</button></div></div>
+    <div class="q"><span class="lbl">Borramiento<span>%</span></span>
+      <div class="seg" data-k="eff" role="group" aria-label="Borramiento"><button type="button" data-v="0" aria-pressed="true" class="on">0–30</button><button type="button" data-v="1" aria-pressed="false">40–50</button><button type="button" data-v="2" aria-pressed="false">60–70</button><button type="button" data-v="3" aria-pressed="false">&ge;80</button></div></div>
+    <div class="q"><span class="lbl">Altura de la presentación<span>de &minus;3 a +3</span></span>
+      <div class="seg" data-k="sta" role="group" aria-label="Altura de la presentación"><button type="button" data-v="0" aria-pressed="true" class="on">&minus;3</button><button type="button" data-v="1" aria-pressed="false">&minus;2</button><button type="button" data-v="2" aria-pressed="false">&minus;1 / 0</button><button type="button" data-v="3" aria-pressed="false">+1 / +2</button></div></div>
+    <div class="q"><span class="lbl">Consistencia del cuello</span>
+      <div class="seg" data-k="con" role="group" aria-label="Consistencia del cuello"><button type="button" data-v="0" aria-pressed="true" class="on">Firme</button><button type="button" data-v="1" aria-pressed="false">Media</button><button type="button" data-v="2" aria-pressed="false">Blanda</button></div></div>
+    <div class="q"><span class="lbl">Posición del cuello</span>
+      <div class="seg" data-k="pos" role="group" aria-label="Posición del cuello"><button type="button" data-v="0" aria-pressed="true" class="on">Posterior</button><button type="button" data-v="1" aria-pressed="false">Media</button><button type="button" data-v="2" aria-pressed="false">Anterior</button></div></div>
+    <div class="result" role="status">
+      <div class="total" id="oTotal">0</div>
+      <div class="interp" id="oInterp">—</div>
+      <div class="bd" id="oBd">—</div>
+    </div>
+  </div>
+
+  <aside class="app-cta" aria-label="Aplicación Partus para iPhone y iPad">
+    <img class="app-shot" src="/app-bishop.jpg" width="150" height="325" loading="lazy" alt="Aplicación Partus en inglés: índice de Bishop con interpretación">
+    <div class="app-txt">
+      <b>La misma calculadora en su iPhone, sin conexión</b>
+      <p>Cinco toques y el total de 0 a 13 con su interpretación, junto a las fechas del embarazo.</p>
+      <p class="app-price">Descarga gratuita. El índice de Bishop es parte de Partus Pro: 3 días de uso gratis y después un pago único (US$4.99 en Estados Unidos; el precio varía según el país), sin suscripción. La aplicación está en inglés.</p>
+      <a class="app-btn" href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-bishop-top&amp;mt=8">Descargar en el App Store</a>
+      <div class="app-qr"><svg role="img" aria-label="Código QR: Partus en el App Store" viewBox="0 0 45 45" class="segno"><path fill="#fff" d="M0 0h45v45h-45z"/><path class="qrline" stroke="#0d1420" d="M2 2.5h7m1 0h1m1 0h3m3 0h2m4 0h1m2 0h1m2 0h1m3 0h1m1 0h7m-41 1h1m5 0h1m1 0h1m2 0h1m2 0h1m3 0h2m1 0h2m2 0h2m3 0h3m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h3m2 0h3m3 0h1m2 0h1m2 0h3m2 0h3m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h2m1 0h1m3 0h1m1 0h2m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h2m3 0h1m3 0h4m2 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m2 0h10m2 0h1m1 0h2m4 0h2m3 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-31 1h2m3 0h1m3 0h2m2 0h1m1 0h1m5 0h1m-32 1h1m2 0h6m1 0h1m4 0h1m1 0h1m6 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h3m-41 1h4m7 0h1m1 0h2m4 0h1m2 0h3m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-37 1h1m2 0h4m3 0h1m1 0h2m3 0h2m2 0h1m1 0h1m3 0h1m8 0h1m1 0h2m-38 1h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h4m1 0h2m3 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h1m-39 1h2m2 0h2m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m5 0h2m3 0h2m-40 1h1m5 0h1m2 0h6m3 0h1m2 0h1m1 0h1m3 0h1m3 0h1m1 0h7m-39 1h1m1 0h1m1 0h2m1 0h5m2 0h3m2 0h1m3 0h2m1 0h1m2 0h4m1 0h1m2 0h2m-37 1h1m9 0h1m1 0h1m2 0h1m4 0h1m2 0h1m5 0h1m1 0h1m1 0h2m1 0h1m-39 1h2m1 0h3m1 0h1m3 0h3m3 0h2m1 0h4m2 0h1m1 0h2m1 0h1m3 0h1m-38 1h3m1 0h2m1 0h1m1 0h1m3 0h4m1 0h3m3 0h4m1 0h1m1 0h1m1 0h1m2 0h3m-39 1h1m3 0h1m1 0h3m2 0h1m1 0h1m5 0h6m2 0h1m1 0h4m1 0h3m1 0h1m1 0h1m-41 1h2m1 0h1m5 0h1m1 0h3m1 0h4m1 0h1m1 0h3m1 0h2m2 0h4m2 0h5m-39 1h1m3 0h4m1 0h1m4 0h1m2 0h4m2 0h4m1 0h5m3 0h1m-37 1h3m7 0h2m4 0h3m2 0h2m1 0h2m2 0h2m4 0h2m-37 1h1m4 0h2m2 0h1m5 0h3m4 0h1m2 0h5m2 0h1m1 0h1m1 0h2m-39 1h1m2 0h3m1 0h2m1 0h2m2 0h1m1 0h3m4 0h2m2 0h1m1 0h3m1 0h5m1 0h2m-41 1h1m2 0h6m1 0h2m3 0h1m4 0h1m3 0h1m3 0h1m2 0h4m4 0h1m-40 1h1m3 0h1m4 0h1m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m4 0h3m1 0h1m1 0h3m-41 1h3m3 0h2m1 0h1m5 0h3m1 0h2m1 0h1m1 0h1m1 0h2m1 0h4m4 0h1m2 0h1m-40 1h2m4 0h2m4 0h1m1 0h2m5 0h1m3 0h3m1 0h2m1 0h2m1 0h4m-40 1h4m2 0h3m1 0h1m1 0h1m6 0h1m4 0h5m2 0h1m3 0h1m1 0h1m2 0h1m-41 1h3m1 0h2m1 0h1m2 0h1m1 0h1m10 0h1m2 0h1m1 0h4m1 0h1m2 0h1m2 0h1m-40 1h8m1 0h1m3 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h1m1 0h5m1 0h4m1 0h1m-41 1h2m5 0h1m2 0h1m1 0h5m1 0h3m1 0h2m1 0h1m5 0h1m2 0h1m1 0h1m1 0h1m-39 1h12m1 0h5m1 0h1m2 0h3m1 0h11m1 0h3m-33 1h1m3 0h1m1 0h2m2 0h2m1 0h3m2 0h2m1 0h4m3 0h1m1 0h1m-39 1h7m1 0h1m1 0h3m2 0h4m3 0h2m2 0h2m3 0h2m1 0h1m1 0h4m-40 1h1m5 0h1m1 0h5m1 0h4m2 0h4m2 0h2m2 0h1m1 0h1m3 0h1m3 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m6 0h1m1 0h2m2 0h1m1 0h1m1 0h5m1 0h6m2 0h2m-41 1h1m1 0h3m1 0h1m1 0h3m2 0h3m1 0h1m2 0h2m1 0h3m1 0h1m2 0h2m3 0h1m1 0h3m-40 1h1m1 0h3m1 0h1m3 0h3m2 0h6m4 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h1m-41 1h1m5 0h1m3 0h2m1 0h4m1 0h2m3 0h1m2 0h1m3 0h2m1 0h1m2 0h3m1 0h1m-41 1h7m1 0h1m2 0h1m1 0h2m1 0h2m2 0h1m1 0h4m1 0h2m2 0h2m3 0h2"/></svg><span>¿Está en una computadora? Escanee el código con la cámara del iPhone para abrir Partus en el App Store.</span></div>
+    </div>
+  </aside>
+
+  <h2>Tabla del índice de Bishop</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Parámetro</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+    <tr><td>Dilatación (cm)</td><td>Cerrado</td><td>1–2</td><td>3–4</td><td>&ge;5</td></tr>
+    <tr><td>Borramiento (%)</td><td>0–30</td><td>40–50</td><td>60–70</td><td>&ge;80</td></tr>
+    <tr><td>Altura de la presentación</td><td>&minus;3</td><td>&minus;2</td><td>&minus;1, 0</td><td>+1, +2</td></tr>
+    <tr><td>Consistencia</td><td>Firme</td><td>Media</td><td>Blanda</td><td>—</td></tr>
+    <tr><td>Posición</td><td>Posterior</td><td>Media</td><td>Anterior</td><td>—</td></tr>
+  </table></div>
+  <p class="fine">La altura de la presentación se mide respecto a las espinas ciáticas. Algunas tablas usan los planos I a IV en
+  lugar de la escala de &minus;3 a +3, por ejemplo la del
+  <a href="https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/documentos/publicaciones/MSP_MANUAL_RECOMENDACIONES_MANEJO_SIT_OBSTETRICAS_VINC_CESAREAS_EVITABLES.pdf">Ministerio de Salud Pública de Uruguay</a>.</p>
+
+  <h2>Cómo interpretar el resultado</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Total</th><th>Interpretación en esta página</th></tr>
+    <tr><td>0–6</td><td>Cuello desfavorable: antes de la oxitocina suele considerarse la maduración cervical (NICE NG207: 6 o menos)</td></tr>
+    <tr><td>7</td><td>Intermedio</td></tr>
+    <tr><td>8–13</td><td>Cuello favorable para la inducción del parto (NICE NG207: 8 o más)</td></tr>
+  </table></div>
+  <p class="fine">No hay un punto de corte universal. El ACOG (guía clínica n.º 9, 2025) señala que se han usado umbrales de 3 a 8.
+  Use el resultado junto con el protocolo de inducción de su centro.</p>
+
+  <h2>Ejemplo</h2>
+  <p>Cuello con 2&nbsp;cm de dilatación (1 punto), 50&nbsp;% de borramiento (1), presentación en &minus;2 (1), consistencia media (1)
+  y posición media (1): total <strong>5</strong>, desfavorable. Con 4&nbsp;cm (2), 80&nbsp;% (3), altura 0 (2), consistencia
+  blanda (2) y posición anterior (2), el total es <strong>11</strong>, favorable.</p>
+
+  <div class="cta">
+    <b>Partus: Pregnancy Wheel, el índice de Bishop junto a las fechas del embarazo.</b>
+    <p>Gestograma, cambio de fecha por ecografía, FIV e índice de Bishop. Sin cuenta, sin recopilar datos y sin conexión. En inglés.</p>
+    <a class="store-btn" href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-bishop&amp;mt=8">Ver Partus en el App&nbsp;Store</a>
+  </div>
+
+  <div class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué es el índice de Bishop?</h3>
+    <p>Es una valoración del cuello uterino antes de inducir el parto, descrita por Edward Bishop en 1964. Suma cinco hallazgos del tacto vaginal (dilatación, borramiento, altura de la presentación, consistencia y posición) y da un total de 0 a 13. También se llama test o puntuación de Bishop.</p>
+    <h3>¿Cómo se calcula el índice de Bishop?</h3>
+    <p>Puntúe cada hallazgo según la tabla y sume: dilatación 0–3, borramiento 0–3, altura de la presentación 0–3, consistencia 0–2 y posición 0–2.</p>
+    <h3>¿Qué índice de Bishop es favorable para la inducción?</h3>
+    <p>La convención más usada considera favorable 8 o más y desfavorable 6 o menos (NICE NG207). El ACOG (2025) recuerda que no existe una definición aceptada por todos.</p>
+    <h3>¿Qué significa un Bishop de 4, 6 u 8?</h3>
+    <p>Con la convención de NICE NG207, 4 y 6 son desfavorables y suele considerarse la maduración cervical antes de la oxitocina; 8 es favorable. Decide el protocolo de su centro.</p>
+    <h3>¿Qué es el índice de Bishop simplificado?</h3>
+    <p>Usa solo dilatación, borramiento y altura de la presentación (0–9 puntos). En un estudio de 2011 (Laughon y colaboradores), más de 5 puntos predijo el parto vaginal tan bien como más de 8 en el índice completo.</p>
+  </div>
+
+  <div class="method">
+  <h2>Método y fuentes</h2>
+  <ul>
+    <li>Total = suma de los cinco parámetros con los puntos de la tabla (0 a 13).</li>
+    <li>Interpretación según NICE NG207: 6 o menos, desfavorable; 8 o más, favorable. El 7 se muestra como intermedio.</li>
+    <li>El índice resume una exploración; no sustituye el juicio clínico ni el protocolo del centro.</li>
+  </ul>
+  <p>Fuentes: Bishop EH. Pelvic scoring for elective induction. <em>Obstet Gynecol</em>. 1964;24:266–268. Cervical Ripening in Pregnancy. <em>ACOG Clinical Practice Guideline No.&nbsp;9</em>. Obstet Gynecol 2025;146:148–160. <em>Inducing labour</em>. NICE NG207, 2021. Laughon SK et al. Using a simplified Bishop score to predict vaginal delivery. <em>Obstet Gynecol</em> 2011;117:805–811.</p>
+  <p>Todos los cálculos se hacen en su navegador; los datos que introduce no se envían a ningún sitio. Esta página es
+  una herramienta de referencia para profesionales de la salud. No ofrece consejo médico ni diagnóstico.</p>
+  <p class="reviewed">Última actualización: <time datetime="2027-01-01">1 de enero de 2027</time> &middot; Publicado por 55DIGITS LLC &middot;
+  Correcciones: <a href="mailto:ep@tommano.com">ep@tommano.com</a></p>
+  </div>
+</main>
+
+<footer>&copy; 2027 55DIGITS LLC &middot; <a href="/">partuswheel.app</a> (en inglés) &middot;
+<a href="/es/calculadora-fum-gestograma.html">Calculadora FUM y gestograma</a> &middot;
+<a href="/es/fecha-de-parto-fiv.html">Fecha de parto tras FIV</a> &middot;
+<a href="https://apps.apple.com/app/apple-store/id6796027980?pt=129160451&amp;ct=web-es-bishop&amp;mt=8">Partus en el App Store</a></footer>
+
+<script>
+(function () {
+  var state = { dil:0, eff:0, sta:0, con:0, pos:0 }, order = ['dil','eff','sta','con','pos'];
+  function calc() {
+    var p = order.map(function (k) { return state[k]; });
+    var t = p.reduce(function (a, b) { return a + b; }, 0);
+    document.getElementById('oTotal').textContent = t;
+    document.getElementById('oInterp').textContent = t <= 6 ? 'Cuello desfavorable (≤ 6)' : t === 7 ? 'Intermedio (7)' : 'Cuello favorable (≥ 8)';
+    document.getElementById('oBd').textContent = p.join('+') + ' · consulte su protocolo de inducción';
+  }
+  document.querySelectorAll('.seg').forEach(function (seg) {
+    var btns = seg.querySelectorAll('button');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+        state[seg.dataset.k] = +b.dataset.v; calc();
+      });
+    });
+  });
+  calc();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "28341c57140f4ee3a4fb2a003dbe55ce"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
